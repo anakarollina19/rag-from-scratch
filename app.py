@@ -16,7 +16,7 @@ import gradio as gr
 
 from rag import config
 from rag.embeddings import list_indexes
-from rag.pdf_preview import page_count, thumbnails
+from rag.pdf_preview import page_count, scanned_pages, thumbnails
 from rag.pipeline import RAG
 from rag.report import build_html, html_to_pdf
 
@@ -60,6 +60,10 @@ def preview_pdf(pdf_path: str | None):
     n = page_count(pdf_path)
     size_mb = os.path.getsize(pdf_path) / 1e6
     info = f"**{os.path.basename(pdf_path)}** · {n} páginas · {size_mb:.1f} MB"
+    scanned = scanned_pages(pdf_path)
+    if scanned:
+        info += (f"\n\n🖼️ **{scanned} página(s) digitalizada(s)** (sem texto): o OCR vai ler o texto "
+                 f"das imagens, o que leva alguns segundos por página.")
     return (info, gr.update(value=1, maximum=n), gr.update(value=n, maximum=n),
             thumbnails(pdf_path, 1, n), gr.update(interactive=True))
 
@@ -77,7 +81,7 @@ def preview_range(pdf_path: str | None, first: float, last: float):
     return thumbnails(pdf_path, first, last), note
 
 
-def index_doc(pdf_path, first, last, model, page_offset, progress=gr.Progress()):
+def index_doc(pdf_path, first, last, model, page_offset, ocr, progress=gr.Progress()):
     if not pdf_path:
         raise gr.Error("Escolha um arquivo PDF.")
     first, last = int(first), int(last)
@@ -88,7 +92,7 @@ def index_doc(pdf_path, first, last, model, page_offset, progress=gr.Progress())
     rag.embedding_model = model
     try:
         path = rag.index_pdf(pdf_path, page_offset=int(page_offset or 0), first_page=first,
-                             last_page=None if last == total else last)
+                             last_page=None if last == total else last, ocr=ocr)
     except ValueError as e:
         raise gr.Error(str(e))
     gr.Info(f"Documento pronto: {len(rag.chunks)} trechos indexados.")
@@ -107,7 +111,8 @@ def format_sources(chunks: list[dict]) -> str:
     return "\n\n".join(lines)
 
 
-def respond(question: str, chat: list, history: list, k: float, rerank: bool, generate: bool):
+def respond(question: str, chat: list, history: list, k: float, rerank: bool, generate: bool,
+            llm: str):
     """Gerador: vai atualizando o chat a cada etapa (busca, fontes, resposta)."""
     question = (question or "").strip()
     if not question:
@@ -124,7 +129,10 @@ def respond(question: str, chat: list, history: list, k: float, rerank: bool, ge
     chat[-1] = {"role": "assistant", "content": format_sources(sources),
                 "metadata": {"title": f"📚 Fontes · {len(sources)} trechos", "status": "done"}}
     if generate:
-        chat.append({"role": "assistant", "content": "✍️ Gerando a resposta com o Gemma (~1 min na CPU)..."})
+        loading = "" if rag.generator_loaded(llm) else " (carregando o modelo...)"
+        chat.append({"role": "assistant",
+                     "content": f"✍️ Gerando a resposta com {config.LLM_MODELS[llm]}{loading}..."})
+        rag.llm = llm
         yield chat, history, ""
         from rag.generation import prompt_formatter
         answer = rag.generator.generate(prompt_formatter(question, sources))
@@ -212,7 +220,7 @@ with gr.Blocks(title="RAG from Scratch") as demo:
     history = gr.State([])  # perguntas feitas: [{question, answer, sources, document, time}]
 
     gr.HTML("<div id='header'><h1>🔎 RAG from Scratch</h1>"
-            "<p>Pergunte sobre um PDF e receba respostas do Gemma 2B com as páginas de origem. "
+            "<p>Pergunte sobre um PDF e receba respostas de um LLM local com as páginas de origem. "
             "Tudo roda no seu computador.</p></div>")
 
     with gr.Tabs() as tabs:
@@ -238,8 +246,12 @@ with gr.Blocks(title="RAG from Scratch") as demo:
                         k = gr.Slider(1, 10, value=config.TOP_K, step=1, label="Trechos usados (k)")
                         rerank = gr.Checkbox(value=config.RERANK, label="Re-ranking",
                                              info="Mais preciso; +1,4 s por pergunta")
-                        generate = gr.Checkbox(value=True, label="Gerar resposta com o Gemma",
+                        generate = gr.Checkbox(value=True, label="Gerar resposta com o LLM",
                                                info="Desligue para ver só a busca (instantâneo)")
+                        llm = gr.Dropdown(label="Modelo de linguagem (LLM)",
+                                          choices=[(v, k) for k, v in config.LLM_MODELS.items()],
+                                          value=config.LLM_MODEL,
+                                          info="Trocar de modelo baixa ~3-5 GB na 1ª vez")
                     clear = gr.Button("🗑️ Limpar conversa", variant="secondary")
 
         # ---- Documentos ----
@@ -260,6 +272,8 @@ with gr.Blocks(title="RAG from Scratch") as demo:
                         page_offset = gr.Number(
                             label="Descontar na numeração", value=0, precision=0,
                             info="Ex.: 12 faz a página 13 do PDF aparecer como página 1")
+                        ocr = gr.Checkbox(value=config.OCR, label="OCR em páginas digitalizadas",
+                                          info="Lê o texto de páginas que são só imagem")
                     index_btn = gr.Button("📥 Indexar documento", variant="primary", interactive=False)
                     index_status = gr.Markdown()
                 with gr.Column(scale=3):
@@ -281,7 +295,7 @@ with gr.Blocks(title="RAG from Scratch") as demo:
                     preview = gr.HTML(elem_id="report-preview")
 
     # ---- eventos ----
-    chat_inputs = [question, chatbot, history, k, rerank, generate]
+    chat_inputs = [question, chatbot, history, k, rerank, generate, llm]
     chat_outputs = [chatbot, history, question]
     send.click(respond, chat_inputs, chat_outputs, show_progress="hidden")
     question.submit(respond, chat_inputs, chat_outputs, show_progress="hidden")
@@ -292,7 +306,7 @@ with gr.Blocks(title="RAG from Scratch") as demo:
     for box in (first_page, last_page):
         box.blur(preview_range, [pdf_file, first_page, last_page], [gallery, range_note])
         box.submit(preview_range, [pdf_file, first_page, last_page], [gallery, range_note])
-    index_btn.click(index_doc, [pdf_file, first_page, last_page, model, page_offset],
+    index_btn.click(index_doc, [pdf_file, first_page, last_page, model, page_offset, ocr],
                     [index_status, doc_menu, doc_status, tabs], show_progress_on=[index_status])
 
     history.change(export_choices, history, selected)

@@ -2,10 +2,19 @@
 import pymupdf
 from PIL import Image
 
+from .ocr import needs_ocr
+
 
 def page_count(pdf_path: str) -> int:
     with pymupdf.open(pdf_path) as doc:
         return len(doc)
+
+
+def scanned_pages(pdf_path: str, first_page: int = 1, last_page: int | None = None) -> int:
+    """Quantas páginas do intervalo não têm texto (vão precisar de OCR)."""
+    with pymupdf.open(pdf_path) as doc:
+        last_page = min(last_page or len(doc), len(doc))
+        return sum(needs_ocr(doc[i].get_text()) for i in range(first_page - 1, last_page))
 
 
 def thumbnails(pdf_path: str, first_page: int = 1, last_page: int | None = None,

@@ -1,0 +1,398 @@
+{
+ "en:How does saliva help with digestion?": {
+  "lang": "en",
+  "question": "How does saliva help with digestion?",
+  "answer": "The context does not specify how saliva helps with digestion, so I cannot answer this question from the provided context.",
+  "seconds": 35.1,
+  "correct": false,
+  "refused": true,
+  "language_ok": true
+ },
+ "en:What causes scurvy?": {
+  "lang": "en",
+  "question": "What causes scurvy?",
+  "answer": "The context does not provide information about what causes scurvy, so I cannot answer this question from the provided context.",
+  "seconds": 17.6,
+  "correct": false,
+  "refused": true,
+  "language_ok": true
+ },
+ "en:What is rickets and what causes it?": {
+  "lang": "en",
+  "question": "What is rickets and what causes it?",
+  "answer": "**What is rickets?**\n\nRickets is a condition that causes soft, weak, and deformed bones that are exceptionally susceptible to fracture. It is common among children in developing countries and is characterized by low bone density.\n\n**What causes rickets?**\n\nVitamin D deficiency is the main cause of rickets. Vitamin D is a nutrient that helps the body absorb calcium and phosphorus, which are essential for bone health. When there is a deficiency of vitamin D, the body cannot absorb calcium and phosphorus properly, which can lead to rickets.",
+  "seconds": 57.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is a goiter and why does it develop?": {
+  "lang": "en",
+  "question": "What is a goiter and why does it develop?",
+  "answer": "A goiter is a gross enlargement of the thyroid gland in the neck. It is often the most visible sign of chronic iodine deficiency, but the consequences of low levels of thyroid hormone can be severe during infancy, childhood, and adolescence as it affects all stages of growth and development.",
+  "seconds": 36.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is pellagra?": {
+  "lang": "en",
+  "question": "What is pellagra?",
+  "answer": "Pellagra is a condition caused by a deficiency of niacin, a B vitamin. Symptoms include fatigue, decreased appetite, and indigestion. If left untreated, pellagra can lead to severe health problems, including diarrhea, dermatitis, dementia, and even death.",
+  "seconds": 32.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:Which vitamin deficiency causes beriberi?": {
+  "lang": "en",
+  "question": "Which vitamin deficiency causes beriberi?",
+  "answer": "The context says that beriberi is caused by diets high in alcohol. The context also says that individuals who consume diets typically low in micronutrients such as those with eating disorders, elderly, and individuals who have gone through gastric bypass surgery are at risk of developing beriberi.",
+  "seconds": 33.6,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is phenylketonuria?": {
+  "lang": "en",
+  "question": "What is phenylketonuria?",
+  "answer": "The context does not provide a definition for phenylketonuria, so I cannot answer this question from the provided context.",
+  "seconds": 16.3,
+  "correct": false,
+  "refused": true,
+  "language_ok": true
+ },
+ "en:What is lactose intolerance?": {
+  "lang": "en",
+  "question": "What is lactose intolerance?",
+  "answer": "Lactose intolerance is a condition where the body's ability to break down lactose, a sugar found in milk and dairy products, is impaired. This can cause the undigested lactose to move to the large intestine, where bacteria can digest it and produce gases that can lead to symptoms such as diarrhea, bloating, and abdominal cramps.",
+  "seconds": 38.2,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is kwashiorkor?": {
+  "lang": "en",
+  "question": "What is kwashiorkor?",
+  "answer": "Kwashiorkor is a severe dietary protein deficiency disease that affects millions of children worldwide. It is characterized by swelling (edema) of the feet and abdomen, poor skin health, growth retardation, low muscle mass, and liver malfunction.",
+  "seconds": 29.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:How is body mass index calculated?": {
+  "lang": "en",
+  "question": "How is body mass index calculated?",
+  "answer": "BMI = [weight (lb) x 703] ÷ height (in)2\n\nWhere:\n\n- BMI is the body mass index\n- Weight is the weight in pounds\n- Height is the height in inches squared\n\nThe BMI is a measure of body fat based on height and weight. It is more predictive of body fatness than weight alone.",
+  "seconds": 47.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is hyponatremia?": {
+  "lang": "en",
+  "question": "What is hyponatremia?",
+  "answer": "Hyponatremia is a condition in which the blood contains too little sodium. This can be caused by excessive sodium loss and/or excessive water intake. When the body loses too much sodium, the sodium levels fall in blood and in the fluid between cells. This causes water to move to where the sodium is more concentrated, which can lead to swelling. If the body does not have enough sodium, it can become dehydrated and this can lead to serious health problems, including coma and death.",
+  "seconds": 50.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:Why is folate important to prevent neural tube defects during pregnancy?": {
+  "lang": "en",
+  "question": "Why is folate important to prevent neural tube defects during pregnancy?",
+  "answer": "Folate is crucial for the growth and specialization of cells of the central nervous system. It is essential for the production of DNA and RNA, and the formation of cells. A deficiency can cause megaloblastic anemia, or the development of abnormal red blood cells, in pregnant women. It can also have a profound effect on the unborn baby.",
+  "seconds": 41.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the role of bile and the gallbladder in fat digestion?": {
+  "lang": "en",
+  "question": "What is the role of bile and the gallbladder in fat digestion?",
+  "answer": "**Role of Bile:**\n\n- Bile is a fluid produced in the liver that helps to digest fats.\n- It acts like dish soap by surrounding fats and facilitating their movement in the watery environment of the small intestine.\n- Bile contains bile salts, lecithin, and substances derived from 320 different dietary components.\n\n**Role of Gallbladder:**\n\n- The gallbladder stores bile until it is released into the small intestine.\n- It releases bile into the small intestine when needed, helping to digest fats.\n- The gallbladder's small size and close proximity to the small intestine allow it to release bile directly into the digestive tract.",
+  "seconds": 62.7,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the glycemic index?": {
+  "lang": "en",
+  "question": "What is the glycemic index?",
+  "answer": "The glycemic index (GI) is a measure of how quickly a food raises blood glucose levels. It is a numeric value that ranges from 0 to 100, with foods with a lower GI having a slower and more sustained rise in blood glucose levels, while foods with a higher GI have a faster and more pronounced rise.",
+  "seconds": 38.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is peristalsis?": {
+  "lang": "en",
+  "question": "What is peristalsis?",
+  "answer": "Peristalsis is a circular wave of smooth muscle contraction that propels food down the tract. It is responsible for the movement and mixing of food in various stages of digestion.",
+  "seconds": 25.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is a complete protein?": {
+  "lang": "en",
+  "question": "What is a complete protein?",
+  "answer": "A complete protein is a food that contains all nine essential amino acids at adequate levels. Foods that are complete protein sources include animal foods such as milk, cheese, eggs, fish, poultry, and meat, and a few plant foods, such as soy and quinoa.",
+  "seconds": 28.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is colostrum?": {
+  "lang": "en",
+  "question": "What is colostrum?",
+  "answer": "Colostrum is the milk produced immediately after birth, prior to the start of mature milk production, and lasts for two to five days after the arrival of the baby. It is thicker than mature breast milk, and is yellowish or creamy in color. Colostrum is packed with concentrated nutrition for newborns and provides them with essential nutrients during those early days.",
+  "seconds": 33.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is botulism?": {
+  "lang": "en",
+  "question": "What is botulism?",
+  "answer": "The context does not provide a definition for botulism, so I cannot answer this question from the context.",
+  "seconds": 16.3,
+  "correct": false,
+  "refused": true,
+  "language_ok": true
+ },
+ "en:What are trans fats and why are they harmful?": {
+  "lang": "en",
+  "question": "What are trans fats and why are they harmful?",
+  "answer": "**What are trans fats?**\n\nTrans fats are a type of fat that is created when unsaturated fatty acids are hydrogenated. Hydrogenation is a chemical process that involves adding hydrogen atoms to unsaturated fatty acids, which changes their structure and properties.\n\n**Why are trans fats harmful?**\n\nTrans fats have been linked to an increased risk of heart disease, stroke, and other health problems. This is because trans fats can raise LDL (\"bad cholesterol\") levels in the blood, which can lead to plaque buildup in the arteries and an increased risk of heart disease. Trans fats can also raise blood pressure, increase inflammation, and contribute to weight gain.\n\n**What the context does not say:**\n\nThe context does not say what the health implications are of naturally occurring trans fats found in animal products.",
+  "seconds": 76.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What are the symptoms of iron deficiency anemia?": {
+  "lang": "en",
+  "question": "What are the symptoms of iron deficiency anemia?",
+  "answer": "The symptoms of iron deficiency anemia include:\n\n- Fatigue\n- Weakness\n- Pale skin\n- Shortness of breath\n- Dizziness\n- Swollen, sore tongue\n\nThe context also mentions that iron deficiency can also cause mental, motor, and behavioral disorders.",
+  "seconds": 35.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What does vitamin A deficiency cause?": {
+  "lang": "en",
+  "question": "What does vitamin A deficiency cause?",
+  "answer": "Vitamin A deficiency causes the following:\n\n- Bitot spots - These are small, yellow or brown spots that appear on the white part of the eye (sclera). They are caused by vitamin A deficiency and are a sign of damage to the eye's blood vessels.\n\n- Dry eyes - Vitamin A deficiency can lead to dryness of the eyes, which can cause discomfort and pain.\n\n- Birth defects - Vitamin A deficiency in pregnant women can cause birth defects in the fetus.\n\n- Cancer - Vitamin A supplements have been found to increase the risk of lung cancer in people who are at high risk for the disease.",
+  "seconds": 61.5,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the difference between soluble and insoluble fiber?": {
+  "lang": "en",
+  "question": "What is the difference between soluble and insoluble fiber?",
+  "answer": "**What is the difference between soluble and insoluble fiber?**\n\n**Soluble fiber** is more easily broken down by bacterial enzymes in the large intestine, while **insoluble fiber** is more difficult to break down. This is because soluble fibers are larger and have a higher molecular weight, making them more difficult for bacteria to digest.\n\n**The context does not explicitly mention what the difference between soluble and insoluble fiber is, so I cannot answer this question from the context.**",
+  "seconds": 51.3,
+  "correct": false,
+  "refused": true,
+  "language_ok": true
+ },
+ "pt:Como a saliva ajuda na digestão?": {
+  "lang": "pt",
+  "question": "Como a saliva ajuda na digestão?",
+  "answer": "A saliva ajuda na digestão ao fornecer água para a molição das proteínas, que são grandes moléculas, e ao ajudar na desmogação das proteínas em diferentes partes.",
+  "seconds": 21.9,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que causa o escorbuto?": {
+  "lang": "pt",
+  "question": "O que causa o escorbuto?",
+  "answer": "O escorbuto é causado por uma deficiência de vitamina C, que é um componente importante da produção de colágeno, um protein que ajuda a manter a estrutura das ossidades e dos órgãos internos. A vitamina C é essencial para a produção de colágeno, e quando não está presente, a produção de colágeno é limitada, o que pode levar a doenças como o escorbuto.",
+  "seconds": 40.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é raquitismo e qual é a sua causa?": {
+  "lang": "pt",
+  "question": "O que é raquitismo e qual é a sua causa?",
+  "answer": "**Raquitismo**\n\nO raquitismo é um estado em que o corpo tem mais radicais livres do que ele pode lidar com, resultando na danificação de células, proteínas, RNA e DNA.\n\nA causa do raquitismo é a exposição a poluição, como poluição por poluição, luz solar excessive, poluição por smoke, poluição por heavy metals e radiação ionizante.",
+  "seconds": 41.7,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é bócio e por que ele se desenvolve?": {
+  "lang": "pt",
+  "question": "O que é bócio e por que ele se desenvolve?",
+  "answer": "A bócio é um processo em que os elétrons são transferidos entre átomos, resultando na formação de moléculas. O desenvolvimento do bócio é um processo que ocorre ao longo da vida, com diferentes níveis de desenvolvimento e risco de doenças.",
+  "seconds": 28.7,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é pelagra?": {
+  "lang": "pt",
+  "question": "O que é pelagra?",
+  "answer": "A pelagra é um estado de deficiência de niacina, que é um componente importante da proteína. A niacina é um tipo de vitaminas que são essenciais para a saúde da pelota, que é um tecido que fica na pele, nos olhos e nos ossinhos.",
+  "seconds": 27.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:A deficiência de qual vitamina causa beribéri?": {
+  "lang": "pt",
+  "question": "A deficiência de qual vitamina causa beribéri?",
+  "answer": "A deficiência de vitamina B1 (thiamin) causa beriberi. A deficiência de thiamin pode causar sintomas como cansamento, dificuldade de coordenação, alterações de visão, descoloração de olhos, e progressão até coma e morte.",
+  "seconds": 30.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é fenilcetonúria?": {
+  "lang": "pt",
+  "question": "O que é fenilcetonúria?",
+  "answer": "A fenilcetonúria é um distúrbio genética que é causado por um erro na produção de um enzima que ajuda a converter o fenilalanine em tyrosine. Isso leva ao acumulo de fenilalanine no corpo, que pode causar danos aos órgãos e à saúde mental.",
+  "seconds": 29.7,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é intolerância à lactose?": {
+  "lang": "pt",
+  "question": "O que é intolerância à lactose?",
+  "answer": "A intolerância à lactose é uma condição em que a lactose, um açúcar encontrado na carne, peixe e produtos lácteos, não é suficiente para ser digerida pelo sistema digestivo. Isso pode ocorrer quando a pessoa não tem a enzima lactase, que é responsável por digerir a lactose.\n\nA lactose é um açúcar que é encontrado na maioria das alimentos que contêm carne, como leite, queijo, molhos e produtos lácteos. Quando a lactose não é digerida, ela fica no intestino e pode causar sintomas como diarreia, estorfa e dor abdominal.",
+  "seconds": 53.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é kwashiorkor?": {
+  "lang": "pt",
+  "question": "O que é kwashiorkor?",
+  "answer": "Kwashiorkor é uma doença que ocorre quando o corpo não tem suficiente proteína em sua dieta. Os sintomas da kwashiorkor incluem edema de pés e mãos, cabelos castanho, anemia, estatura menor do que a média, desnutrição, estatura menor do que a média e problemas cardíacos.",
+  "seconds": 31.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Como é calculado o índice de massa corporal?": {
+  "lang": "pt",
+  "question": "Como é calculado o índice de massa corporal?",
+  "answer": "O índice de massa corporal (BMI) é um cálculo que é usado para avaliar o nível de peso e a composição corporal. Ele é definido como a razão entre a altura e o peso. O BMI é um indicador importante da saúde, pois pode indicar se um indivíduo está underpeso, overweight ou obeso.\n\nA fórmula para calcular o BMI é:\n\nBMI = peso (kg) / altura (m)²\n\nA altura é medida da ponta do quadril e a largura da cintura. O peso é medida com uma fita. O BMI é um valor numérico, que varia de acordo com o sexo, idade e altura.\n\nA tabela a seguir apresenta os limites do BMI para diferentes níveis de peso:\n\n| BMI | Peso |\n|---|---|\n| Underweight | Abaixo de 18,5 |\n| Peso normal | 18,5 a 24,9 |\n| Overweight | 25 a 29,9 |\n| Obese | Acima de 30 |\n\nA BMI é um instrumento importante para avaliar o risco de doenças cardíacas, diabetes tipo 2 e outros doenças crônicas.",
+  "seconds": 101.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é hiponatremia?": {
+  "lang": "pt",
+  "question": "O que é hiponatremia?",
+  "answer": "**Hiponatremia** is a condition in which the blood contains too little sodium. This can be caused by excessive water loss, excessive sodium intake, or a combination of both. Symptoms of hyponatremia include nausea, muscle cramps, confusion, dizziness, and in severe cases, coma and death.",
+  "seconds": 36.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:Por que o folato é importante para prevenir defeitos do tubo neural na gravidez?": {
+  "lang": "pt",
+  "question": "Por que o folato é importante para prevenir defeitos do tubo neural na gravidez?",
+  "answer": "O folato é importante para prevenir defeitos do tubo neural na gravidez porque é crucial para a produção de DNA e RNA, que são essenciais para a formação de células. Um déficit de folato pode causar megaloblastic anemia, ou a formação de células anormales, nas gestantes. Isso pode levar a problemas de saúde, como surdez e problemas de desenvolvimento.",
+  "seconds": 39.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Qual é o papel da bile e da vesícula biliar na digestão de gorduras?": {
+  "lang": "pt",
+  "question": "Qual é o papel da bile e da vesícula biliar na digestão de gorduras?",
+  "answer": "A bile é um fluido produzido pelo sistema digestivo que ajuda na digestion de gorduras. Ela é armazenada na vesícula biliar e é libertada para o intestino delgado quando a alimentação é ingestada. A bile ajuda a romper os gorduras em micelles, que são pequenas unidades que permitem que os gorduras possam ser absorvidos pelo corpo.",
+  "seconds": 35.7,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é o índice glicêmico?": {
+  "lang": "pt",
+  "question": "O que é o índice glicêmico?",
+  "answer": "O índice glicêmico é um valor numérico que indica a velocidade com que o corpo processa e absorve os carboidratos. Ele é usado como uma ferramenta para ajudar os indivíduos a escolher alimentos mais saudáveis.\n\nA tabela 4.1 no artigo fornece uma comparação entre diferentes alimentos em termos do seu índice glicêmico.",
+  "seconds": 36.1,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é peristaltismo?": {
+  "lang": "pt",
+  "question": "O que é peristaltismo?",
+  "answer": "A resposta para a pergunta: O que é peristaltismo?\n\nPeristaltismo é um tipo de kontrakção muscular que propõe alimentos através do intestino delgado. Este processo é responsável por mover os alimentos em diferentes etapas da digestion, como a fase de digitação.",
+  "seconds": 27.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é uma proteína completa?": {
+  "lang": "pt",
+  "question": "O que é uma proteína completa?",
+  "answer": "Uma proteína completa é uma proteína que contém todos os aminoácidos necessários para a construção de proteínas. As proteínas são longas cadenas de aminoácidos que são essenciais para a construção de todos os orgânios do corpo, incluindo o tecido muscular, o tecido nervoso, o tecido óseo e os órgãos sanguíneos.",
+  "seconds": 32.5,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é colostro?": {
+  "lang": "pt",
+  "question": "O que é colostro?",
+  "answer": "Colostro é a primeira fase de leite materno, que é produzida logo após o parto e que é mais rica em nutrientes do que o leite materno normal. Ela é um líquido proteinoso que é produzido pelos alvéoli, que são células especializadas que são encontradas na mama. Colostro é mais rico em gordura e proteínas do que o leite materno normal, e é um importante combustível para o desenvolvimento do bebê.",
+  "seconds": 44.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é botulismo?": {
+  "lang": "pt",
+  "question": "O que é botulismo?",
+  "answer": "The context does not provide any information about botulismo, so I cannot answer this question from the context.",
+  "seconds": 16.0,
+  "correct": false,
+  "refused": true,
+  "language_ok": false
+ },
+ "pt:O que são gorduras trans e por que fazem mal?": {
+  "lang": "pt",
+  "question": "O que são gorduras trans e por que fazem mal?",
+  "answer": "**O que são gorduras trans?**\n\nGorduras trans são um tipo de gordura que é resultante da hidratação de ácidos gorduras naturais. O processo de hidratação envolve a substituição de um grupo de átomos de hidrogênio por outros, resultando na formação de um grupo de átomos de carbono.\n\n**Por que as gorduras trans são consideradas negativas?**\n\nAs gorduras trans são consideradas negativas porque eles podem levar ao desenvolvimento de doenças cardíacas. Isso porque os gorduras trans têm uma estrutura que é similar à estrutura dos ácidos gorduras naturais, mas com um grupo de átomos de carbono adicional. Isso significa que os gorduras trans são processados pelo corpo como se estivessem ácidos gorduras naturais, o que leva ao acumulo de gordura no corpo.\n\n**O que podemos fazer para evitar as gorduras trans?**\n\nPara evitar as gorduras trans, podemos evitar alimentos que contenham ingredientes como:\n\n* Cookies\n* Cakerias\n* Chips\n* Candies\n* Frozen dinners\n* Salada de frutas e verduras",
+  "seconds": 98.0,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Quais são os sintomas da anemia por deficiência de ferro?": {
+  "lang": "pt",
+  "question": "Quais são os sintomas da anemia por deficiência de ferro?",
+  "answer": "Os sintomas da anemia por deficiência de ferro incluem:\n\n* Fatigue\n* Fraqueza\n* Palidez da pele\n* Curva de rosto fraca\n* Fraqueza do fluxo sanguíneo\n* Dizzinesia\n* Estoril\n* Estrofação da garganta",
+  "seconds": 33.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que a deficiência de vitamina A causa?": {
+  "lang": "pt",
+  "question": "O que a deficiência de vitamina A causa?",
+  "answer": "A deficiência de vitamina A causa problemas nas coberturas e liningas dos olhos, incluindo bitot spots, que são cicatrizes e podem levar à perda de visão.",
+  "seconds": 21.8,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Qual é a diferença entre fibra solúvel e insolúvel?": {
+  "lang": "pt",
+  "question": "Qual é a diferença entre fibra solúvel e insolúvel?",
+  "answer": "A fibra solúvel é aquela que é mais fácil para os bactérias de digerir, enquanto a fibra insolúvel é aquela que é mais difícil para os bactérias de digerir.",
+  "seconds": 24.8,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ }
+}

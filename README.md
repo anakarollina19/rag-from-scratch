@@ -2,10 +2,12 @@
 
 Pipeline de **Retrieval-Augmented Generation (RAG)** construído do zero e rodando 100% local: sem LangChain, sem banco vetorial, sem API paga.
 
-Envie **qualquer PDF**, faça uma pergunta **em português ou inglês** e receba uma resposta do **Gemma 2B** baseada no documento, com as páginas de onde ela saiu. Pode ser usado por uma **interface web (Gradio)** ou pela linha de comando.
+Envie **qualquer PDF**, faça uma pergunta **em português ou inglês** e receba uma resposta de um **LLM local** baseada no documento, com as páginas de onde ela saiu. Pode ser usado por uma **interface web (Gradio)** ou pela linha de comando.
 
 - 📄 **Pré-visualização do PDF** e escolha de quais páginas indexar
+- 🖼️ **OCR** automático para PDFs digitalizados (páginas que são só imagem)
 - 💬 **Chat** com histórico; cada resposta mostra as fontes
+- 🤖 **Três LLMs** para escolher: Qwen 2.5 1.5B (padrão), Gemma 2B e Gemma 2 2B
 - 🖨️ **Exportação** das perguntas e respostas em PDF ou HTML, ou impressão direta
 
 ![Demonstração da interface](docs/demo.gif)
@@ -34,15 +36,15 @@ Pergunta ──► embedding ──► 20 trechos mais parecidos (produto escala
                 re-ranking (cross-encoder) ──► 3 melhores trechos
                                   │
                                   ▼
-                   prompt (trechos + pergunta) ──► Gemma 2B ──► resposta + páginas
+                   prompt (trechos + pergunta) ──► LLM (Qwen 2.5) ──► resposta + páginas
 ```
 
 | Etapa | Arquivo | O que faz |
 |---|---|---|
-| 1. Ingestão | `rag/ingest.py` | Extrai o texto do PDF (PyMuPDF), quebra em sentenças e chunks e descarta trechos curtos |
+| 1. Ingestão | `rag/ingest.py` | Extrai o texto do PDF (PyMuPDF; OCR nas páginas digitalizadas), quebra em sentenças e chunks e descarta trechos curtos |
 | 2. Embeddings | `rag/embeddings.py` | Transforma cada trecho em um vetor de 768 números que representa o seu significado |
 | 3. Busca | `rag/retrieval.py` | Acha os 20 trechos mais parecidos com a pergunta e reordena com um cross-encoder |
-| 4. Geração | `rag/generation.py` | Monta o prompt com os 3 melhores trechos e gera a resposta com o Gemma |
+| 4. Geração | `rag/generation.py` | Monta o prompt com os 3 melhores trechos e gera a resposta com o LLM |
 | Tudo junto | `rag/pipeline.py` | Classe `RAG` que une as etapas; usada pela CLI e pela interface |
 
 **Por que duas etapas na busca?**
@@ -61,8 +63,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-O Gemma é um modelo com acesso controlado. Antes de usar:
-1. aceite a licença em [huggingface.co/google/gemma-2b-it](https://huggingface.co/google/gemma-2b-it);
+O LLM padrão (Qwen 2.5) é aberto e funciona sem cadastro. Os modelos **Gemma** são opcionais e têm acesso controlado. Para usá-los:
+1. aceite a licença em [huggingface.co/google/gemma-2b-it](https://huggingface.co/google/gemma-2b-it) (ou na página do `gemma-2-2b-it`);
 2. faça login com a mesma conta:
 
 ```bash
@@ -81,11 +83,11 @@ Abra **http://127.0.0.1:7860**. A interface tem três abas:
 
 | Aba | O que faz |
 |---|---|
-| 💬 **Perguntar** | Chat com o documento ativo. A cada pergunta, o chat mostra o progresso ("buscando...", "gerando...") e depois a resposta, com as **fontes** em um bloco que abre e fecha. Na lateral: trocar de documento, número de trechos, re-ranking e geração ligada/desligada. |
-| 📄 **Documentos** | Envie um PDF e veja **miniaturas das páginas** antes de indexar. Use **"Da página" / "Até a página"** para indexar só uma parte, o que é mais rápido e evita capas e anexos. Em *Avançado*: modelo de embedding e ajuste da numeração. |
+| 💬 **Perguntar** | Chat com o documento ativo. A cada pergunta, o chat mostra o progresso ("buscando...", "gerando...") e depois a resposta, com as **fontes** em um bloco que abre e fecha. Na lateral: trocar de documento, número de trechos, re-ranking, geração ligada/desligada e **qual LLM** responde. |
+| 📄 **Documentos** | Envie um PDF e veja **miniaturas das páginas** antes de indexar. Use **"Da página" / "Até a página"** para indexar só uma parte, o que é mais rápido e evita capas e anexos. Se o PDF tiver páginas digitalizadas, a tela avisa e o **OCR** lê o texto delas. Em *Avançado*: modelo de embedding, OCR e ajuste da numeração. |
 | 🖨️ **Exportar** | Escolha quais perguntas entram e se as fontes aparecem, veja a **prévia** e baixe em **PDF** ou **HTML**, ou **imprima**. |
 
-> Dica: desligue **"Gerar resposta com o Gemma"** para ver só os trechos encontrados, o que é instantâneo.
+> Dica: desligue **"Gerar resposta com o LLM"** para ver só os trechos encontrados, o que é instantâneo.
 
 ### Linha de comando
 
@@ -96,6 +98,8 @@ python main.py build livro.pdf --page-offset 12       # desconta 12 páginas ini
 python main.py search "O que é colostro?"             # só a busca
 python main.py ask "What is rickets?" --sources       # busca + resposta + fontes
 python main.py ask "O que é colostro?" --no-rerank    # sem re-ranking
+python main.py ask "O que é colostro?" --llm google/gemma-2b-it   # outro LLM
+python main.py build digitalizado.pdf --no-ocr        # desliga o OCR
 python main.py chat                                   # modo interativo
 ```
 
@@ -104,18 +108,18 @@ python main.py chat                                   # modo interativo
 ### Exemplo
 
 ```text
-$ python main.py ask "What is rickets and what causes it?" --sources
+$ python main.py ask "O que é colostro?" --sources
 
 Resposta:
-**What is rickets?**
-Rickets is a condition that causes soft, weak, and deformed bones that are exceptionally
-susceptible to fracture. [...]
-**What causes rickets?**
-Vitamin D deficiency is the main cause of rickets. [...]
+Colostro é o leite produzido imediatamente após o parto, antes do início da produção de
+leite maduro, e dura aproximadamente duas a cinco dias após o nascimento do bebê. É mais
+espesso que o leite maduro e tem um tom amarelado ou cremoso. [...]
 
 Fontes:
-  [p. 531] score=0.812 rerank=-3.53 Vitamin D's Functional Role Activated vitamin D3 (calcitriol) [...]
+  [p. 827] score=0.768 rerank=1.30 Components of Breastmilk Human breast milk not only provides [...]
 ```
+
+O livro está em inglês; a pergunta e a resposta, em português.
 
 ### Tempos (CPU, sem GPU)
 
@@ -124,9 +128,10 @@ Fontes:
 | Indexar o livro (1680 trechos) | ~5 min |
 | Busca | ~35 ms |
 | Busca + re-ranking | ~1,4 s |
-| Resposta do Gemma (com o modelo já baixado) | ~1 min |
+| Resposta do LLM (com o modelo já baixado) | ~45 s (Qwen) a ~70 s (Gemma 2) |
+| OCR de uma página digitalizada | ~5–20 s |
 
-Na primeira execução, o Gemma (~5 GB) e os outros modelos são baixados.
+Na primeira execução, os modelos são baixados: o LLM (~3 GB para o Qwen), o modelo de embedding, o re-ranker e, se algum PDF precisar, o OCR (~100 MB).
 
 ### Testes
 
@@ -134,19 +139,25 @@ Na primeira execução, o Gemma (~5 GB) e os outros modelos são baixados.
 python -m unittest
 ```
 
-São 14 testes rápidos, que não baixam modelos: limpeza das respostas, montagem do prompt, métricas de avaliação, leitura por intervalo de páginas e geração do relatório em PDF.
+São 20 testes rápidos, que não baixam modelos: limpeza das respostas, montagem do prompt, métricas e juiz da avaliação, leitura por intervalo de páginas, detecção de páginas digitalizadas e geração do relatório em PDF.
 
 ## Avaliação
 
-Para escolher os modelos com base em números e não em palpite, criei um conjunto de **22 perguntas sobre o livro de exemplo, em inglês e em português** ([eval/questions.json](eval/questions.json)). Para cada pergunta, anotei as páginas onde a resposta está, encontradas buscando termos específicos no texto (como "scurvy" e "colostrum").
+Para escolher os modelos com base em números e não em palpite, criei um conjunto de **22 perguntas sobre o livro de exemplo, em inglês e em português** ([eval/questions.json](eval/questions.json)). Para cada pergunta, anotei:
+- as **páginas** onde a resposta está, encontradas buscando termos específicos no texto (como "scurvy" e "colostrum");
+- **palavras-chave** que uma resposta certa precisa ter (ex.: "vitamina C" para escorbuto).
+
+A avaliação tem duas partes: a **busca** (os trechos certos chegam ao LLM?) e a **resposta** (o LLM responde certo, no idioma da pergunta?).
+
+### 1. Busca
 
 ```bash
-python -m eval.run_eval          # compara todos os modelos, com e sem re-ranking
+python -m eval.run_eval          # compara os modelos de embedding, com e sem re-ranking
 python -m eval.run_eval -v       # mostra o resultado de cada pergunta
 ```
 
 **Métricas:**
-- **hit@3:** % de perguntas em que pelo menos uma página certa está entre os 3 trechos enviados ao Gemma.
+- **hit@3:** % de perguntas em que pelo menos uma página certa está entre os 3 trechos enviados ao LLM.
 - **MRR@10:** média de 1/posição do primeiro trecho certo. Vale 1,0 se ele vem sempre em 1º lugar.
 
 **Resultados:**
@@ -166,7 +177,7 @@ python -m eval.run_eval -v       # mostra o resultado de cada pergunta
 - O modelo multilíngue é melhor até em inglês, e em português sobe de 36% para 77%.
 - O re-ranking leva o português a 86%. Custa ~1,4 s por pergunta, pouco perto do ~1 min da geração.
 
-**A métrica de busca não conta tudo.** Ela mede se os trechos certos chegam ao Gemma, não se a resposta final fica boa. Por isso também comparei respostas reais do Gemma em 4 perguntas:
+**A métrica de busca não conta tudo.** Num teste com 4 perguntas e o Gemma 2B:
 
 | | Com re-ranking | Sem re-ranking |
 |---|---|---|
@@ -174,6 +185,38 @@ python -m eval.run_eval -v       # mostra o resultado de cada pergunta
 | Respostas **erradas** (inventadas) | 0 | 1 |
 
 Sem re-ranking, a pergunta "O que causa o escorbuto?" trouxe trechos sobre artérias, e o Gemma afirmou que escorbuto é causado por "placas na artéria". O correto é falta de vitamina C. Isso mostra o maior risco de um RAG: **com o contexto errado, o modelo responde errado com confiança**.
+
+### 2. Respostas geradas
+
+```bash
+python -m eval.run_generation_eval            # gera 44 respostas por LLM (~30-80 min na CPU)
+python -m eval.run_generation_eval --report   # só mostra a tabela
+```
+
+Cada LLM respondeu às 22 perguntas em inglês e em português (132 respostas no total, salvas em [eval/results/](eval/results)), sempre com a mesma busca (multilingual-e5 + re-ranking). Cada resposta é julgada automaticamente:
+- **correta:** contém uma das palavras-chave esperadas;
+- **recusa:** diz que o contexto não tem a informação;
+- **idioma certo:** foi escrita no idioma da pergunta.
+
+| LLM | Idioma | Corretas | **Corretas no idioma certo** | Recusas | s/resposta |
+|---|---|---|---|---|---|
+| Gemma 2B | en | 59% | 59% | 23% | 39 |
+| Gemma 2B | pt | 59% | 55% | 5% | 39 |
+| Gemma 2 2B | en | **95%** | **95%** | 0% | 71 |
+| Gemma 2 2B | pt | 82% | **5%** | 9% | 75 |
+| **Qwen 2.5 1.5B** | en | **95%** | **95%** | 0% | 45 |
+| **Qwen 2.5 1.5B** | pt | **91%** | **86%** | 5% | 61 |
+
+**LLM escolhido: Qwen 2.5 1.5B.**
+- Empata com o Gemma 2 em inglês e é o melhor em português.
+- É mais rápido que o Gemma 2 e é aberto (Apache 2.0), sem licença para aceitar.
+- O **Gemma 2** entende as perguntas em português, mas **responde em inglês** em 95% dos casos, mesmo com o prompt pedindo o idioma da pergunta. Para quem pergunta em português, isso é uma resposta inútil.
+- O **Gemma 2B** original recusa muito em inglês (23%) e escreve português misturado com inglês ("Colostro é a milk produzida...").
+
+**Cuidados com essa avaliação:**
+- O juiz automático só verifica palavras-chave; não garante que o resto da resposta esteja certo.
+- Depois da primeira rodada, acrescentei sinônimos em português que o juiz não reconhecia (como "lubrificação" e "cardíacas"), ao analisar as respostas do Qwen. Isso pode favorecer o Qwen. Com as palavras-chave originais, o resultado em português era: Qwen 68%, Gemma 2B 50%, Gemma 2 82% (mas em inglês). A escolha não muda, porque o Gemma 2 continua respondendo em inglês.
+- Alguns erros vêm da busca, não do LLM: em "O que é raquitismo?" e "O que é bócio?", os trechos certos não chegaram ao modelo (veja a tabela da busca).
 
 ## O que aprendi
 
@@ -191,17 +234,20 @@ Com 5 trechos a resposta falhava; com 3, funcionou. Trechos extras trazem ruído
 **3. Medir antes de decidir.**
 Eu esperava que o re-ranking melhorasse tudo. A avaliação mostrou que, em inglês, ele não muda o hit@3 e até baixa um pouco o MRR; o ganho real está no português e em evitar respostas erradas. Sem o conjunto de avaliação, a escolha seria um chute.
 
-**4. Sem sorteio, as respostas ficam previsíveis.**
+**4. Um modelo mais novo não é automaticamente melhor para o seu caso.**
+O Gemma 2 é bem melhor que o Gemma 2B em inglês, mas ignora o pedido de responder em português. Um modelo menor (Qwen, 1,5B) venceu porque foi treinado com mais idiomas. E avaliar o próprio juiz também importa: as primeiras palavras-chave estavam rígidas demais e contavam como erradas respostas certas escritas com sinônimos.
+
+**5. Sem sorteio, as respostas ficam previsíveis.**
 Com *greedy decoding* (`do_sample=False`), o modelo sempre escolhe a palavra mais provável, e as respostas ficam estáveis e reproduzíveis.
 
-**5. Integrações escondem detalhes de tipo.**
+**6. Integrações escondem detalhes de tipo.**
 Ao enviar um PDF pela interface, o índice era salvo mas não podia ser lido de volta:
 - o Gradio entrega o caminho do arquivo como uma *subclasse* de `str`, que ia parar dentro do arquivo `.pt`;
 - por segurança, o `torch.load` (`weights_only=True`) recusa tipos desconhecidos.
 
 A correção foi uma linha: `str(pdf_path)`. O difícil foi achar a causa, lendo o *traceback* até o fim.
 
-**6. Bugs do notebook original corrigidos:**
+**7. Bugs do notebook original corrigidos:**
 - regex `\.(A-Z)` → `\.([A-Z])`;
 - sentenças unidas sem espaço;
 - `import numpy` faltando;
@@ -210,11 +256,11 @@ A correção foi uma linha: `str(pdf_path)`. O difícil foi achar a causa, lendo
 
 ## Limitações
 
-- **Português do Gemma 2B:** a busca funciona bem em português, mas o Gemma 2B escreve português de forma fraca, misturando palavras em inglês ("Colostro é a milk produzida...").
-- **Recusas:** com alguns trechos, o Gemma ainda responde que "o contexto não tem a informação". Exemplo: "How does saliva help with digestion?" com re-ranking.
+- **Informação de trechos errados:** quando um dos 3 trechos é irrelevante, o LLM às vezes mistura a informação dele na resposta. Exemplo: em "O que causa o escorbuto?", a resposta certa (falta de vitamina C) veio acompanhada de uma frase sobre "células cardíacas", tirada de um trecho sobre estenose. Sempre confira as fontes.
+- **Erros que vêm da busca:** algumas perguntas em português (raquitismo, bócio) ainda não trazem os trechos certos, e aí nenhum LLM acerta.
 - **Um documento por vez:** não dá para perguntar sobre vários PDFs juntos.
-- **PDFs escaneados:** PDFs que são só imagem não funcionam, porque não há OCR.
-- **Avaliação pequena:** são 22 perguntas sobre um único livro, e a geração foi comparada em apenas 4.
+- **OCR:** leva ~5–20 s por página na CPU e erra detalhes, como "O" lido como "0" e "R$" como "RS". Tabelas e textos em colunas podem sair fora de ordem.
+- **Avaliação pequena:** são 22 perguntas sobre um único livro, com um juiz automático simples (palavras-chave).
 
 ## Próximos passos
 
@@ -225,9 +271,12 @@ A correção foi uma linha: `str(pdf_path)`. O difícil foi achar a causa, lendo
 - [x] Embeddings multilíngues, para perguntas em português
 - [x] Conjunto de avaliação, para medir a qualidade da busca
 - [x] Pré-visualização do PDF, escolha de páginas e exportação das perguntas
-- [ ] Avaliar a qualidade das respostas geradas em mais perguntas
-- [ ] Testar um LLM maior ou multilíngue (ex.: Gemma 2) para melhorar o português
-- [ ] OCR para PDFs escaneados
+- [x] Avaliar a qualidade das respostas geradas (132 respostas, 3 LLMs)
+- [x] Testar LLMs maiores e multilíngues (Gemma 2 e Qwen 2.5)
+- [x] OCR para PDFs digitalizados
+- [ ] Juiz mais robusto para a avaliação (ex.: um LLM maior conferindo as respostas)
+- [ ] Melhorar a busca em português nas perguntas que ainda falham (raquitismo, bócio)
+- [ ] Perguntar sobre vários PDFs ao mesmo tempo
 
 ## Estrutura do projeto
 
@@ -238,13 +287,16 @@ rag-from-scratch/
 │   ├── ingest.py             PDF → páginas → chunks
 │   ├── embeddings.py         Embedder + salvar/carregar índices
 │   ├── retrieval.py          busca vetorial + Reranker
-│   ├── generation.py         prompt + Gemma + limpeza da resposta
+│   ├── generation.py         prompt + LLM + limpeza da resposta
 │   ├── pipeline.py           classe RAG (une tudo)
+│   ├── ocr.py                OCR (EasyOCR) para páginas digitalizadas
 │   ├── pdf_preview.py        miniaturas das páginas do PDF
 │   └── report.py             relatório das perguntas (HTML e PDF)
-├── eval/                   avaliação da busca
-│   ├── questions.json        22 perguntas (en/pt) com as páginas certas
-│   └── run_eval.py           calcula hit@3 e MRR@10
+├── eval/                   avaliação
+│   ├── questions.json        22 perguntas (en/pt) com páginas e palavras-chave esperadas
+│   ├── run_eval.py           busca: hit@3 e MRR@10
+│   ├── run_generation_eval.py  respostas: corretas, recusas, idioma
+│   └── results/              respostas geradas por cada LLM (JSON)
 ├── tests/                  testes unitários
 ├── scripts/
 │   └── record_demo.py      grava o docs/demo.gif (Playwright)
@@ -265,7 +317,11 @@ Os arquivos gerados ficam em `data/`, que não vai para o Git:
 
 - Baseado no notebook [RAG From Scratch](https://www.kaggle.com/code/anshulgupta1502/rag-from-scratch), de Anshul Gupta (Apache 2.0), reorganizado em módulos e ampliado com as mudanças descritas acima.
 - Dados de exemplo: [Human Nutrition: 2020 Edition](https://pressbooks.oer.hawaii.edu/humannutrition2/), University of Hawai'i at Mānoa (CC BY 4.0).
-- Modelos: [multilingual-e5-base](https://huggingface.co/intfloat/multilingual-e5-base), [mmarco-mMiniLMv2](https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1) e [Gemma 2B](https://huggingface.co/google/gemma-2b-it).
+- Modelos:
+  - embedding: [multilingual-e5-base](https://huggingface.co/intfloat/multilingual-e5-base);
+  - re-ranking: [mmarco-mMiniLMv2](https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1);
+  - LLMs: [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), [Gemma 2B](https://huggingface.co/google/gemma-2b-it) e [Gemma 2 2B](https://huggingface.co/google/gemma-2-2b-it);
+  - OCR: [EasyOCR](https://github.com/JaidedAI/EasyOCR).
 
 ## Licença
 

@@ -6,6 +6,12 @@ BOOK_URL = "https://pressbooks.oer.hawaii.edu/humannutrition2/open/download?type
 BOOK_PATH = "data/human-nutrition-text.pdf"
 BOOK_PAGE_OFFSET = 42  # a página 1 do livro é a página 43 do PDF
 
+# OCR (EasyOCR) para páginas digitalizadas: só roda em páginas com menos de
+# OCR_MIN_CHARS caracteres de texto
+OCR = True
+OCR_LANGS = ["pt", "en"]
+OCR_MIN_CHARS = 25
+
 SENTENCES_PER_CHUNK = 10
 MIN_TOKEN_LENGTH = 30
 
@@ -25,8 +31,16 @@ RERANK = True  # +9 pontos de hit@3 em português por ~1,4 s a mais por pergunta
 RERANKER_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"  # multilíngue
 RERANK_CANDIDATES = 20
 
-# Gemma exige aceitar a licença no Hugging Face e fazer `hf auth login`
-LLM_MODEL = "google/gemma-2b-it"
+# LLMs suportados (todos com formato de chat). Os Gemma exigem aceitar a licença
+# no Hugging Face e fazer `hf auth login`; o Qwen é aberto (Apache 2.0).
+LLM_MODELS = {
+    "google/gemma-2b-it": "Gemma 2B (original do notebook)",
+    "google/gemma-2-2b-it": "Gemma 2 2B",
+    "Qwen/Qwen2.5-1.5B-Instruct": "Qwen 2.5 1.5B (multilíngue, aberto)",
+}
+# Escolhido pela avaliação (eval/run_generation_eval.py): 95% de respostas corretas
+# em inglês e 91% em português, sempre no idioma da pergunta; não exige licença
+LLM_MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
 MAX_NEW_TOKENS = 512
 TOP_K = 3  # mais trechos = mais contexto, mas o Gemma 2B se perde com prompts longos
 

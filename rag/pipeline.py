@@ -7,11 +7,12 @@ from .retrieval import Reranker, retrieve
 
 class RAG:
     def __init__(self, embedding_model: str = config.EMBEDDING_MODEL,
-                 rerank: bool = config.RERANK):
+                 rerank: bool = config.RERANK, llm: str = config.LLM_MODEL):
         # Os modelos são carregados só quando necessários: o embedding é leve,
-        # mas o Gemma ocupa ~10 GB de RAM e leva um tempo para carregar.
+        # mas o LLM ocupa ~10 GB de RAM e leva um tempo para carregar.
         self.embedding_model = embedding_model
         self.rerank = rerank
+        self.llm = llm
         self._embedders: dict[str, Embedder] = {}
         self._reranker = None
         self._generator = None
@@ -31,15 +32,20 @@ class RAG:
             self._reranker = Reranker()
         return self._reranker
 
+    def generator_loaded(self, llm: str) -> bool:
+        return self._generator is not None and self._generator.name == llm
+
     @property
     def generator(self):
-        if self._generator is None:
+        # troca de LLM descarta o anterior: dois na memória não cabem em muitas máquinas
+        if self._generator is None or self._generator.name != self.llm:
             from .generation import Generator  # importa transformers só quando precisa
-            self._generator = Generator()
+            self._generator = None
+            self._generator = Generator(self.llm)
         return self._generator
 
-    def index_pdf(self, pdf_path: str, page_offset: int = 0,
-                  first_page: int = 1, last_page: int | None = None) -> str:
+    def index_pdf(self, pdf_path: str, page_offset: int = 0, first_page: int = 1,
+                  last_page: int | None = None, ocr: bool = config.OCR) -> str:
         """Lê, divide e indexa um PDF (ou só um intervalo de páginas dele).
 
         O índice vira o ativo. Retorna o caminho do índice.
@@ -47,7 +53,7 @@ class RAG:
         # str(): o Gradio entrega o caminho como uma subclasse de str, que o
         # torch.load (com weights_only=True) se recusa a ler de volta
         pdf_path = str(pdf_path)
-        pages = open_and_read_pdf(pdf_path, page_offset, first_page, last_page)
+        pages = open_and_read_pdf(pdf_path, page_offset, first_page, last_page, ocr)
         chunks = chunk_pages(pages)
         path = index_path_for(pdf_path)
         if first_page > 1 or last_page:  # um índice por intervalo, sem sobrescrever o PDF inteiro

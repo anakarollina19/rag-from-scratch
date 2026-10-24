@@ -1,0 +1,398 @@
+{
+ "en:How does saliva help with digestion?": {
+  "lang": "en",
+  "question": "How does saliva help with digestion?",
+  "answer": "Saliva plays a crucial role in the initial stages of digestion, particularly when we chew our food. As mentioned in the context, saliva contains various enzymes and substances that facilitate the breakdown of food:\n\n1. **Enzymes**: Saliva contains an enzyme called salivary amylase, which begins the process of breaking down carbohydrates into simpler sugars. This enzymatic action starts the chemical breakdown of complex carbohydrates like starch.\n\n2. **Lubrication**: Saliva acts as a natural lubricant, helping to moisten the food particles, making them easier to swallow and digest. This also aids in the formation of a bolus, a smooth ball of food that can be easily moved through the digestive tract.\n\n3. **Preparation for Chewing**: Before we actually chew our food, saliva helps soften it up. By coating the food particles with saliva, it makes them softer and easier to chew, ensuring that they are well-mixed with the tooth surfaces.\n\nIn summary, saliva not only serves as a medium for the transfer of food from the mouth to the stomach but also performs essential roles in preparing the food for further digestion by providing necessary enzymes and facilitating its mechanical breakdown.",
+  "seconds": 129.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What causes scurvy?": {
+  "lang": "en",
+  "question": "What causes scurvy?",
+  "answer": "Scurvy is caused by a vitamin C deficiency. This condition results from an inadequate intake of vitamin C, leading to symptoms such as bleeding gums, bruising, fatigue, weakness, poor wound healing, and joint pain.",
+  "seconds": 18.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is rickets and what causes it?": {
+  "lang": "en",
+  "question": "What is rickets and what causes it?",
+  "answer": "Rickets is a condition affecting children's bones, particularly their skeletal system. It is characterized by soft, weak, deformed bones that are highly susceptible to fractures. This condition arises due to a deficiency in vitamin D, which plays a crucial role in regulating calcium absorption in the body. Without sufficient vitamin D, the body cannot effectively absorb calcium from food or supplements, leading to weakened bones. Rickets is more prevalent in developing countries where access to proper nutrition might be limited, and it is also common in darker-skinned populations and individuals living in areas with reduced sunlight exposure during winter months.",
+  "seconds": 35.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is a goiter and why does it develop?": {
+  "lang": "en",
+  "question": "What is a goiter and why does it develop?",
+  "answer": "A goiter is an enlarged thyroid gland located at the front of the neck. It develops due to iodine deficiency, which leads to low levels of thyroid hormone production. Thyroid hormones regulate various bodily functions such as metabolism, growth, and development. Without sufficient iodine, the thyroid gland struggles to produce enough thyroid hormone, resulting in goiter formation. Goiters can lead to several health issues, including fatigue, sensitivity to cold, constipation, weight gain, depression, and dry, itchy skin.",
+  "seconds": 32.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is pellagra?": {
+  "lang": "en",
+  "question": "What is pellagra?",
+  "answer": "Pellagra is a condition caused by a lack of niacin (also known as vitamin B3) in the diet. The symptoms of pellagra include fatigue, decreased appetite, indigestion, and eventually diarrhea, dermatitis (skin inflammation), dementia, and sometimes death. Pellagra was particularly prevalent among poor populations in the past due to their reliance on coarse grains like cornmeal as their primary food source.",
+  "seconds": 24.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:Which vitamin deficiency causes beriberi?": {
+  "lang": "en",
+  "question": "Which vitamin deficiency causes beriberi?",
+  "answer": "Beriberi is caused by a deficiency in thiamin (vitamin B1). According to the provided context, this condition occurs specifically in individuals who consume diets high in alcohol, which leads to thiamin deficiency.",
+  "seconds": 19.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is phenylketonuria?": {
+  "lang": "en",
+  "question": "What is phenylketonuria?",
+  "answer": "Phenylketonuria (PKU) is a rare genetic disorder where individuals lack a functional enzyme needed to convert the amino acid phenylalanine into the amino acid tyrosine. Without this conversion process, phenylalanine builds up in the body, leading to various health issues such as brain damage, seizures, and other neurological problems if left untreated. The condition is often detected early through newborn screening programs, and dietary restrictions involving avoiding foods high in phenylalanine are necessary to manage the disorder effectively.",
+  "seconds": 30.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is lactose intolerance?": {
+  "lang": "en",
+  "question": "What is lactose intolerance?",
+  "answer": "Lactose intolerance is a condition caused when an individual's digestive system cannot properly break down lactose, which is a type of sugar found in milk and other dairy products. This inability to fully digest lactose leads to symptoms such as gas, bloating, and abdominal pain after consuming dairy products. People who suffer from lactose intolerance often need to limit or avoid dairy foods due to these gastrointestinal issues.",
+  "seconds": 25.2,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is kwashiorkor?": {
+  "lang": "en",
+  "question": "What is kwashiorkor?",
+  "answer": "Kwashiorkor is a severe form of malnutrition caused by a lack of sufficient protein in the diet. It primarily affects children under the age of five, particularly those living in impoverished areas where access to proper nutrition is limited. The condition is characterized by significant weight loss, swollen limbs, and changes in skin texture and color.\n\nThe term \"Kwashiorkor\" originates from the Yoruba language spoken in Nigeria, meaning \"rejected one.\" This name reflects its prevalence among infants who were previously breastfed but later switched to a diet lacking adequate proteins due to economic or social factors such as the birth of a sibling.\n\nSymptoms of Kwashiorkor include:\n\n1. Edema (swelling) of the legs and feet.\n2. Light-colored, thinning hair.\n3. Anemia.\n4. A pot-bellied appearance.\n5. Shiny skin.\n\nChildren suffering from Kwashiorkor often exhibit growth retardation and reduced muscle mass. Additionally, there can be issues with liver function, further contributing to overall health problems.\n\nHistorically, Kwashiorkor has affected millions of children globally, especially during famines when food supplies are scarce. While mortality rates have decreased somewhat over time, many children continue to succumb to this condition once treatment begins.",
+  "seconds": 65.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:How is body mass index calculated?": {
+  "lang": "en",
+  "question": "How is body mass index calculated?",
+  "answer": "Body mass index (BMI) is calculated by multiplying one's weight in pounds by 703 (the conversion factor from pounds to kilograms) and then dividing the result by the square of their height in inches (or meters if converted to metric units). Mathematically, this is expressed as:\n\n\\[ \\text{BMI} = \\frac{\\text{Weight (lbs)} \\times 703}{\\text{Height (inches)^2}} \\]\n\nFor example, if someone weighs 150 lbs and is 5 feet 10 inches tall, their BMI would be approximately 24.9. This calculation helps determine whether an individual falls into categories like underweight (< 18.5), normal weight (18.5–24.9), overweight (25–29.9), or obese (> 30).\n\nIt's important to note that while BMI provides a useful general indicator of body composition, it should not be used as the sole measure of overall health. Other indicators such as waist circumference, blood pressure, and specific biomarkers also play significant roles in assessing health risks associated with different levels of BMI.",
+  "seconds": 65.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is hyponatremia?": {
+  "lang": "en",
+  "question": "What is hyponatremia?",
+  "answer": "Hyponatremia is a medical condition characterized by abnormally low levels of sodium in the blood. This occurs when there's an imbalance between the amount of water consumed and the amount of sodium excreted from the body.\n\nTo elaborate further:\n\n1. **Symptoms**: Symptoms of hyponatremia include nausea, muscle cramps, confusion, dizziness, and in severe cases, coma and even death.\n\n2. **Causes**:\n   - **Excessive Sodium Loss**: This could happen due to excessive sweating, particularly during prolonged periods of intense physical activity.\n   - **Water Intake**: Consuming large amounts of water without adequate sodium replacement can lead to hyponatremia.\n   - **Illnesses**: Conditions like vomiting, diarrhea, or illnesses that cause significant fluid loss can contribute to hyponatremia.\n\n3. **Physiological Events**:\n   - **Sodium Levels Fall**: As water intake exceeds sodium loss, sodium levels drop in both blood and interstitial fluids.\n   - **Water Moves to Where Solutes Are More Concentrated**: Water tends to move towards areas with higher concentrations of dissolved substances, leading to cellular swelling.\n   - **Cells Swell**: This swelling can affect various organs, potentially leading to complications if severe enough.\n\n4. **Prevention**:\n   - Athletes need to be aware of proper hydration strategies, especially during endurance activities.\n   - Proper nutrition, including sodium supplementation, is crucial to prevent hypon",
+  "seconds": 79.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:Why is folate important to prevent neural tube defects during pregnancy?": {
+  "lang": "en",
+  "question": "Why is folate important to prevent neural tube defects during pregnancy?",
+  "answer": "Folate is important to prevent neural tube defects during pregnancy because it plays a crucial role in the formation of cells and the production of DNA and RNA. A deficiency in folate can lead to megaloblastic anemia, where abnormal red blood cells develop, and it can also affect the development of the spinal cord and its protective coverings. Adequate folate intake during pregnancy, particularly in the first eight weeks, helps reduce the risk of neural tube defects, including spina bifida, which is a common birth defect caused by incomplete closure of the spine. This ensures proper fetal development and reduces the incidence of severe physical and mental disabilities associated with neural tube defects.",
+  "seconds": 44.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the role of bile and the gallbladder in fat digestion?": {
+  "lang": "en",
+  "question": "What is the role of bile and the gallbladder in fat digestion?",
+  "answer": "The gallbladder stores bile, which is secreted by the liver and plays a crucial role in fat digestion. Bile acts as an emulsifier, breaking down large fat globules into smaller droplets that can be more easily absorbed by the intestines. It also contains enzymes such as bile salts and cholesterol that help to break down fats further. When bile enters the small intestine during digestion, it mixes with the fatty acids and triglycerides from the partially digested food, forming micelles. These micelles then move towards the intestinal villi, where they are absorbed into the bloodstream via the lymph vessels. The combination of bile's emulsifying properties and the action of the small intestine's muscles (peristalsis) ensures efficient fat digestion and absorption.",
+  "seconds": 48.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the glycemic index?": {
+  "lang": "en",
+  "question": "What is the glycemic index?",
+  "answer": "The glycemic index (GI) is a measure of how quickly and how much a particular type of carbohydrate causes an increase in blood glucose levels after consumption. It ranks foods based on their effect on blood glucose compared to a standard amount of pure glucose.\n\nTo elaborate further:\n\n1. **Definition**: The GI assigns a numerical value between 0 and 100 to each food item. Foods with a lower GI tend to cause a slower and smaller increase in blood glucose than those with a higher GI.\n\n2. **Measurement**: The GI is calculated by comparing the blood glucose response of a specific food to that of a reference food, typically either glucose or white bread. This allows researchers to quantify the impact of different foods on blood glucose levels.\n\n3. **Applications**: Understanding the GI can help individuals make informed dietary choices. For example, people with diabetes might choose foods with a lower GI to manage their blood glucose levels more effectively.\n\n4. **Health Implications**: Research suggests that diets rich in low-GI foods can contribute to better health outcomes such as reduced risk of obesity, Type 2 diabetes, and cardiovascular diseases.\n\nIn summary, the glycemic index provides a standardized method for evaluating the impact of different foods on blood glucose levels, aiding in nutritional planning and health management.",
+  "seconds": 72.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is peristalsis?": {
+  "lang": "en",
+  "question": "What is peristalsis?",
+  "answer": "Peristalsis refers to circular waves of smooth muscle contraction that propel food along the digestive tract. These waves move substances from the esophagus into the stomach and continue through the intestines, aiding in the process of digestion.",
+  "seconds": 16.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is a complete protein?": {
+  "lang": "en",
+  "question": "What is a complete protein?",
+  "answer": "According to the provided context, a complete protein source contains all nine essential amino acids necessary for human nutrition. These essential amino acids are crucial for various physiological processes including growth, repair, and maintenance of tissues. Examples of complete protein sources include:\n\n1. Animal-based foods like milk, cheese, eggs, fish, poultry, and meat.\n2. A few plant-based foods such as soy and quinoa.\n\nThe context emphasizes that these complete protein sources are rich in essential amino acids and are considered high-quality protein sources. It's important to note that while most plant-based foods are deficient in certain essential amino acids, they can still contribute to overall protein intake through complementary eating patterns with other food groups.",
+  "seconds": 41.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is colostrum?": {
+  "lang": "en",
+  "question": "What is colostrum?",
+  "answer": "Colostrum is the milk produced immediately after birth, typically within the first few days postpartum. It is characterized by its thick consistency and yellowish or creamy appearance. Colostrum contains higher concentrations of proteins, fats, and other essential nutrients compared to mature breast milk. These properties make it particularly beneficial for newborns' survival and growth. The composition of colostrum varies slightly between individuals but generally includes high levels of antibodies, which help protect the newborn against infections. Additionally, colostrum aids in the elimination of meconium, the first stool passed by newborns, making it crucial for their health and well-being.",
+  "seconds": 37.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is botulism?": {
+  "lang": "en",
+  "question": "What is botulism?",
+  "answer": "Botulism is a serious illness caused by consuming food contaminated with the bacteria Clostridium botulinum. Symptoms typically appear within 12 to 36 hours after ingestion and can include muscle weakness, particularly in the face, arms, legs, and chest. Severe cases can lead to paralysis, respiratory distress, and even death if left untreated.",
+  "seconds": 24.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What are trans fats and why are they harmful?": {
+  "lang": "en",
+  "question": "What are trans fats and why are they harmful?",
+  "answer": "Trans fats are a type of fat that occurs when unsaturated fatty acids undergo a process called hydrogenation, which adds hydrogen atoms to make the fat more stable and solid at room temperature. This process is commonly used in the food industry to improve the texture and shelf-life of baked goods, snacks, and other processed foods.\n\nThe primary reason trans fats are considered harmful is due to their impact on cardiovascular health. Research has shown that consuming high levels of trans fats increases the risk of developing heart disease, including conditions like coronary artery disease and stroke. Trans fats also contribute to inflammation in the body, which can lead to chronic diseases such as diabetes and obesity.\n\nAdditionally, trans fats interfere with the function of certain enzymes in the body, particularly those involved in metabolism and energy production. They can also affect blood lipid profiles, leading to higher levels of \"bad\" cholesterol (LDL) and lower levels of \"good\" cholesterol (HDL). This imbalance can increase the risk of plaque buildup in arteries, further contributing to heart disease.\n\nIn summary, trans fats are detrimental to health primarily due to their role in promoting inflammation, increasing the risk of heart disease, and interfering with normal metabolic functions.",
+  "seconds": 66.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What are the symptoms of iron deficiency anemia?": {
+  "lang": "en",
+  "question": "What are the symptoms of iron deficiency anemia?",
+  "answer": "According to the provided context, the symptoms of iron deficiency anemia include:\n\n1. Fatigue\n2. Weakness\n3. Pale skin\n4. Shortness of breath\n5. Dizziness\n6. Swollen, sore tongue\n\nThese symptoms are related to the essential functions of iron in energy metabolism and blood health.",
+  "seconds": 24.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What does vitamin A deficiency cause?": {
+  "lang": "en",
+  "question": "What does vitamin A deficiency cause?",
+  "answer": "Vitamin A deficiency can cause several issues, including:\n\n1. Complete vision loss due to insufficient intake of dietary vitamin A over time.\n\n2. Dryness of the eyes, which is known as \"bitot's spots\" or xerophthalmia. This can progress to ulcers on the cornea and potentially lead to blindness if left untreated.\n\n3. Impaired growth and development in children, particularly affecting limb, heart, eye, and ear development during fetal stages of life.\n\n4. Increased risk of certain types of cancer, such as those of the lung, neck, and liver, according to research findings.\n\n5. Compromised immune system function, as vitamin A plays a crucial role in maintaining healthy tissue lining and covering organs.\n\nThe context provided highlights how vitamin A deficiency impacts various aspects of health, emphasizing its importance in preventing blindness, supporting growth and development, protecting against cancer, and maintaining overall immunity.",
+  "seconds": 51.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the difference between soluble and insoluble fiber?": {
+  "lang": "en",
+  "question": "What is the difference between soluble and insoluble fiber?",
+  "answer": "Soluble fiber dissolves in water and forms a gel-like substance when mixed with it. This type of fiber is easier for bacteria in the large intestine to break down, which leads to its potential health benefits like improving cholesterol and blood sugar levels. On the other hand, insoluble fiber does not dissolve in water and passes through the digestive system relatively intact. It helps prevent constipation by adding bulk to the stool and stimulating bowel movements.",
+  "seconds": 29.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Como a saliva ajuda na digestão?": {
+  "lang": "pt",
+  "question": "Como a saliva ajuda na digestão?",
+  "answer": "A saliva ajuda na digestão de várias maneiras:\n\n1. Aumenta a lubrificação do alimento, facilitando sua passagem pelo estômago e intestino delgado.\n\n2. Contém enzimas como a amilasa, que começa o processo de desidratamento dos alimentos grandes em pequenos pedaços.\n\n3. Contém bicarbonato de sódio, que ajuda a neutralizar o ácido gástrico produzido no estômago.\n\n4. Ajuda a dissolver alguns tipos de nutrientes, como os minerais presentes nos alimentos.\n\n5. Promove uma sensação de saciedade, ajudando a controlar a ingestão calórica.\n\n6. Possui propriedades antimicrobianas, ajudando a prevenir infecções gastrointestinais.\n\nNo entanto, é importante notar que a saliva não é capaz de realizar todos os processos de digestão necessários para a absorção efetiva dos nutrientes. Ela serve mais como um auxiliar na preparação do alimento antes da digestão completa.",
+  "seconds": 63.8,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que causa o escorbuto?": {
+  "lang": "pt",
+  "question": "O que causa o escorbuto?",
+  "answer": "O escorbuto é causado por uma deficiência de vitamina C. Esta condição pode levar à perda de tecido gingival e sangramento dos dentes, conhecida como escorbuto gengival. A vitamina C também está envolvida no processo de coagulação sanguínea, ajudando a prevenir hemorragias internas. Além disso, a falta de vitamina C pode afetar o funcionamento das células cardíacas, aumentando o risco de doenças cardiovasculares.",
+  "seconds": 35.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é raquitismo e qual é a sua causa?": {
+  "lang": "pt",
+  "question": "O que é raquitismo e qual é a sua causa?",
+  "answer": "Oraquismo é um problema de saúde onde os tecidos musculares ficam rígidos e esticáveis ​​devido à falta de oxigênio durante o sono. A causa mais comum desse problema é a obesidade, pois o excesso de peso pode pressionar os músculos contra os nervos e vasos sanguíneos, reduzindo a circulação sanguínea e causando dor muscular. Outras condições que podem levar ao raquitismo incluem a hipertensão arterial, a doença renal crônica e a síndrome da insuficiência cardíaca.",
+  "seconds": 38.3,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é bócio e por que ele se desenvolve?": {
+  "lang": "pt",
+  "question": "O que é bócio e por que ele se desenvolve?",
+  "answer": "Bócio é um aglomerado de células mortas ou inflamatórias que se forma na cavidade bucal, geralmente no interior da gengiva. Ele pode ser causado pela perda excessiva de dente, dentes afiados, mal posicionamento dos dentes, doenças periodontais, entre outros fatores. O processo de desenvolvimento do bócio ocorre quando o tecido gingival começa a se desintegrar e se transformar em uma massa de células inflamadas e mortas. Isso acontece porque os tecidos gingivais estão constantemente sendo renovados, mas a perda de células está acelerada pelo óbito celular, o que resulta em uma acumulação crescente de células inflamatórias e mortas. Este processo pode levar ao comprometimento da saúde bucal e à perda progressiva de dentes.",
+  "seconds": 53.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é pelagra?": {
+  "lang": "pt",
+  "question": "O que é pelagra?",
+  "answer": "Pelagra é uma condição médica causada por deficiência de niacina (niacin), também conhecida como pobreza de vitamina B3. As principais características da doença incluem:\n\n1. Fadiga e falta de apetite\n2. Diarreia\n3. Dermatites (inflamações na pele)\n4. Depressão mental ou demência\n5. Em casos graves, pode levar à morte\n\nEsses sintomas são frequentemente seguidos por outros chamados \"quatro D's\" - diarreia, dermatites, depressão e, em alguns casos, morte.\n\nA causa principal dessa condição é o consumo inadequado de alimentos ricos em niacina, especialmente no caso de pessoas com dieta limitada em proteínas vegetais. A niacina é um precursor importante para a produção de norepinefrina, um hormônio que regula a função cerebral e muscular.\n\nNo contexto cultural dos povos das Ilhas do Pacífico, como os nativos hawaianos, a prática tradicional era consumir carne ou peixes acompanhadas de farinha de milho (taro). Essa combinação fornecia uma boa quantidade de proteína e niacina necessárias para manter a saúde e o bem-estar dessas comunidades.",
+  "seconds": 70.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:A deficiência de qual vitamina causa beribéri?": {
+  "lang": "pt",
+  "question": "A deficiência de qual vitamina causa beribéri?",
+  "answer": "A deficiência da vitamina B1 (também conhecida como riboflavina ou vitamina B1) causa beribéri. Esta condição é caracterizada por sintomas semelhantes ao beribéri, incluindo confusão, perda de coordenação motora, alterações visuais, histerias e pode levar à coma e morte. A deficiência dessa vitamina ocorre principalmente em indivíduos que bebem muito álcool, pois o consumo excessivo de álcool pode causar uma deficiência de vitamina B1. Outros indivíduos com risco são aqueles que também consumem um dieta baixa em nutrientes, como pessoas com transtornos alimentares, idosos e indivíduos que tiveram cirurgia de redução do estômago.",
+  "seconds": 50.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é fenilcetonúria?": {
+  "lang": "pt",
+  "question": "O que é fenilcetonúria?",
+  "answer": "Fenilcetonúria é uma condição rara de genética onde o organismo não pode converter corretamente um aminoácido chamado fenilalanina em outro aminoácido chamado tyrosina. Isso causa uma acumulação excessiva da fenilalanina e seus produtos metabólicos no corpo.\n\nA Fenilcetonúria é causada por uma deficiência na enzima famosa para a metabolização da fenilalanina, conhecida como enzima idoneo-hidroxilase. Esta deficiência impede que a fenilalanina seja convertida corretamente em tyrosina, resultando em sua acumulação no corpo.\n\nSe a Fenilcetonúria não for tratada adequadamente, essa acumulação pode levar à perda progressiva de função cerebral e ao desenvolvimento de convulsões. A Fenilcetonúria é geralmente diagnosticada através de exames médicos específicos e é frequentemente associada com problemas de saúde relacionados à nutrição, especialmente a falta de proteínas essenciais.\n\nÉ importante mencionar que a Fenilcetonúria é uma condição rara e que muitos indivíduos sem sintomas podem ter esta condição subapresentada ou não diagnosticada.",
+  "seconds": 70.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é intolerância à lactose?": {
+  "lang": "pt",
+  "question": "O que é intolerância à lactose?",
+  "answer": "Intolerância à lactose é uma condição em que o corpo não consegue digerir completamente o açúcar encontrado na leite e seus derivados, como leite condensado ou creme de leite. Quando a pessoa não tem suficiente enzima para descompor o lactose, ele não é adequadamente decomposto resultando em um estado chamado intolerância ao lactose. A substância indigesta se move para o intestino grosso onde os bactérias podem lhe dar vida. A digestão bacteriana do lactose produz gás que causa sintomas como diarreia, desconforto no estômago e dores abdominais. A intolerância ao lactose geralmente ocorre nos adultos e está associada com raça. As pessoas da África negra, hispânica, americana indígena e asiática têm mais frequência dessa condição enquanto aqueles da descendência europeia tem menos. Muitas pessoas com intolerância ao lactose podem tolerar algum nível de produtos lácteos na dieta. A gravidade dos sintomas depende da quantidade de lactose consumida e da grau de deficiência de enzimas lactosas.",
+  "seconds": 65.5,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é kwashiorkor?": {
+  "lang": "pt",
+  "question": "O que é kwashiorkor?",
+  "answer": "Kwashiorkor é uma doença causada por uma deficiência severa de proteína na dieta. As principais características dessa condição incluem:\n\n1. Edema dos pés e das pernas: A presença de excesso de líquido em certos tecidos.\n\n2. Pelo fino e escuro: Os cabelos podem ser levemente brancos ou pretos.\n\n3. Anemia: Uma falta de ferro no sangue.\n\n4. Um abdômen estreito: A parte inferior do corpo pode parecer mais curta.\n\n5. Pele seca e oleosa: A pele pode ficar seca e com manchas.\n\n6. Falta de crescimento: O desenvolvimento físico pode ser prejudicado.\n\n7. Problemas hepáticos: O funcionamento do fígado pode ser afetado.\n\nO nome \"kwashiorkor\" vem da língua ghanês e significa \"rejeitado\". Essa palavra foi usada porque era o tipo de mal mais comum entre os bebês que tinham acabado de ser abandonados, geralmente para dar lugar a um novo bebê nas famílias.\n\nA causa principal desse problema é a falta de proteínas suficientes na dieta infantil, especialmente durante o período de crescimento rápido. Quando crianças não recebem o suficiente de proteínas, eles têm menos amino",
+  "seconds": 73.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Como é calculado o índice de massa corporal?": {
+  "lang": "pt",
+  "question": "Como é calculado o índice de massa corporal?",
+  "answer": "O Índice de Massa Corporal (IMC) é calculado usando medidas de altura e peso do indivíduo. O IMC é uma medida que indica se um indivíduo está abaixo do peso (com um IMC menor que 18,5), em excesso de peso (com um IMC acima de 25), ou obeso (com um IMC acima de 30).\n\nAlém disso, o IMC também pode indicar riscos para saúde, como doenças cardíacas, diabetes tipo 2 e outras condições crônicas. No entanto, é importante notar que o IMC não é capaz de distinguir entre gordura saudável e gordura prejudicial. Portanto, é sempre recomendado consultar um profissional de saúde para avaliar completamente o estado de saúde de uma pessoa.",
+  "seconds": 49.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é hiponatremia?": {
+  "lang": "pt",
+  "question": "O que é hiponatremia?",
+  "answer": "Hiponatremia é uma condição médica em que o nível de sal nos rins e no líquido entre os células cai abaixo do normal. Isso ocorre quando há perda excessiva de sal através da sudorínia durante exercícios prolongados ou atividades físicas intensas.\n\nA hiponatremia pode ser causada por:\n\n1. Perda excessiva de sal na sudorínia durante exercícios prolongados.\n2. Diluição do sal no sangue e no líquido intercelular.\n3. Movimento de água para onde os sais estão mais concentrados (isto é, para dentro das células).\n4. Sessões de células se expandem.\n5. Acumulação de líquidos nas pulmões e cérebro pode causar condições graves como convulsões, coma e morte.\n\nPara evitar hiponatremia, os atletas devem aumentar seu consumo de sal após um exercício prolongado.",
+  "seconds": 54.6,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Por que o folato é importante para prevenir defeitos do tubo neural na gravidez?": {
+  "lang": "pt",
+  "question": "Por que o folato é importante para prevenir defeitos do tubo neural na gravidez?",
+  "answer": "O folato é essencial para prevenir defeitos do tubo neural durante a gravidez por várias razões:\n\n1. Fortificação de alimentos: O aumento da fortificação de cereais com folato nos Estados Unidos e Canadá após 1996 ajudou a reduzir significativamente o número de deficiências de folato no país, o que contribuiu para uma diminuição dos defeitos do tubo neural.\n\n2. Prevenção de deficiências: Uma das principais funções do folato é produzir DNA e RNA, além de promover a formação de células. Quando a mulher está grávida, seu corpo precisa de mais folato para suportar os altos níveis de produção de sangue necessário para alimentar o bebê.\n\n3. Proteção fetal: O folato também ajuda a proteger o feto contra lesões ao tubo neural, um processo crucial para o desenvolvimento do cérebro e do sistema nervoso central.\n\n4. Redução de riscos: As deficiências de folato podem levar à formação de células anormais de sangue, conhecidas como anemia megaloblástica, e podem afetar negativamente o desenvolvimento do bebê.\n\n5. Impacto direto: O folato tem um forte impacto durante o primeiro quarto de gestação, quando o tubo neural",
+  "seconds": 78.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Qual é o papel da bile e da vesícula biliar na digestão de gorduras?": {
+  "lang": "pt",
+  "question": "Qual é o papel da bile e da vesícula biliar na digestão de gorduras?",
+  "answer": "A bile e a vesícula biliar desempenham um papel crucial na digestão de gorduras no corpo humano.\n\nA bile é produzida pelo fígado e armazenada na vesícula biliar antes de ser liberada para o intestino delgado. Ela ajuda a dissolver os alimentos que contêm gordura, tornando-os mais facilmente absorvidos pela corrente sanguínea.\n\nO papel específico da bile na digestão de gorduras inclui:\n\n1. Dissolução dos ácidos gordurosos: A bile dissolve os ácidos gordurosos (triglicerídeos) em pequenas partículas chamadas micelas. Essas micelas são capazes de se estender por todo o intestino delgado, permitindo que os ácidos gordurosos sejam absorvidos.\n\n2. Emulsificação: A bile também tem a função de emulsificar os ácidos gordurosos, tornando-as mais fáceis de serem absorvidos pelas células do intestino delgado.\n\n3. Transporte: Os ácidos gordurosos solúveis são então transportados para as células do intestino delgado através das chômures (chômurs), uma espécie de \"transportador\" que permite a passagem desses ácidos gordurosos para dentro das células.\n\nEm resumo, a",
+  "seconds": 75.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é o índice glicêmico?": {
+  "lang": "pt",
+  "question": "O que é o índice glicêmico?",
+  "answer": "O índice glicêmico (IG) é uma medida utilizada para classificar os alimentos em termos de como eles afetam a taxa de açúcar no sangue após sua ingestão. Especificamente, ele mede quanto um determinado alimento aumenta a concentração de açúcar no sangue em comparação com um alimento controlado, geralmente o açúcar simples ou a farinha de trigo.\n\nAqui estão alguns pontos importantes sobre o IG:\n\n1. **Medição**: O IG é calculado comparando a resposta血糖ílica de um alimento específico ao açúcar simples ou à farinha de trigo.\n\n2. **Características dos Alimentos**: Os alimentos são classificados em diferentes categorias baseados no IG, incluindo alimentos baixos, médios e altos na relação entre a quantidade de carboidratos e a resposta血糖ílica.\n\n3. **Implicações**: Um alto IG pode indicar que o alimento provoca uma alta taxa de açúcar no sangue rapidamente, enquanto um IG baixo sugere que o alimento leva mais tempo para ser absorvido pelo corpo.\n\n4. **Aplicação**: O IG é usado por nutricionistas, dietéticos e pesquisadores para ajudar na escolha de alimentos saudáveis e na avaliação da dieta de indivíduos.\n\n5. **Limitações**:",
+  "seconds": 76.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é peristaltismo?": {
+  "lang": "pt",
+  "question": "O que é peristaltismo?",
+  "answer": "Peristaltism é um processo de movimento circular das células musculares (peristálticos) no intestino delgado e no intestino grosso. Esses movimentos são responsáveis por mover o alimento pela trama digestiva, levando-o para a próxima etapa de processamento.\n\nEsses movimentos são realizados através da contração e relaxamento repetitivo dos músculos intestinais. A contração inicial é seguida por uma fase de relaxamento, permitindo que o material se desloque mais adiante na trama digestiva. Este ciclo continua até que o alimento esteja completamente processado e absorvido pelos órgãos internos ou eliminado como fezes.\n\nA peristalticidade é essencial para garantir que os alimentos sejam bem digeridos e absorvidos pelo corpo humano. Se houver problemas com essa função, pode levar à obstrução intestinal, distúrbios gastrointestinais e outros problemas de saúde relacionados ao funcionamento normal do sistema digestivo.",
+  "seconds": 55.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é uma proteína completa?": {
+  "lang": "pt",
+  "question": "O que é uma proteína completa?",
+  "answer": "Uma proteína completa é um tipo de proteína que contém todos os nove aminoácidos essenciais necessários para o corpo humano funcionar corretamente. Esses aminoácidos são cruciais para várias funções do corpo, como a formação de tecido muscular e ósseo, produção de hormônios e anticorpos, entre outras.\n\nAs proteínas completas podem ser encontradas em alimentos animal, como carne, peixe, ovos, leite e derivados, além de alguns vegetais, como soja e quinoa. No entanto, algumas proteínas não completas também existem, como a gilatina, que é produzida pelo processo de coagulação da pele (collagen).\n\nAlguns exemplos de proteínas completas incluem:\n\n1. Soja\n2. Leite e seus derivados\n3. Carne e peixes\n4. Pão integral\n5. Alface\n6. Abacate\n7. Amêndoas\n8. Grãos integrais\n9. Frutas como banana e maçã\n\nPor outro lado, as proteínas incompletas geralmente não fornecem todas as nove aminoácidos necessárias. Por exemplo, grãos são deficients em lisinina, enquanto leguminosas são deficientes em metionina ou tryptofano. Emb",
+  "seconds": 76.0,
+  "correct": true,
+  "refused": true,
+  "language_ok": true
+ },
+ "pt:O que é colostro?": {
+  "lang": "pt",
+  "question": "O que é colostro?",
+  "answer": "Colostro é o leite produzido imediatamente após o parto, antes do início da produção de leite maduro, e dura aproximadamente duas a cinco dias após o nascimento do bebê. É mais espesso que o leite maduro e tem um tom amarelado ou cremoso.\n\nEsta líquida proteica-rich atende às necessidades nutricionais dos recém-nascidos durante os primeiros dias. Embora tenha uma pequena quantidade, é rica em vitamina D, minerais e anticorpos immunitários que são transferidos da mãe ao bebê através do leite.",
+  "seconds": 38.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que é botulismo?": {
+  "lang": "pt",
+  "question": "O que é botulismo?",
+  "answer": "Botulism is a rare but potentially fatal illness caused by a toxin produced by the bacterium Clostridium botulinum. This bacterium can produce spores that survive in soil and feed on organic matter such as meat, vegetables, and honey. When these spores enter the body through contaminated food or water, they germinate and release the neurotoxin.\n\nSymptoms typically include weakness, difficulty speaking, slurred speech, double vision, blurred vision, dry mouth, difficulty swallowing, and breathing difficulties. In severe cases, paralysis can occur, leading to respiratory failure requiring mechanical ventilation.\n\nPrevention involves careful handling of foods containing high levels of protein, particularly canned goods, and avoiding homemade sauerkraut and other fermented foods if possible. Proper storage of food and maintaining good hygiene practices are crucial in preventing botulism.",
+  "seconds": 44.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que são gorduras trans e por que fazem mal?": {
+  "lang": "pt",
+  "question": "O que são gorduras trans e por que fazem mal?",
+  "answer": "Gorduras trans são substâncias sintéticas produzidas pela indústria alimentícia através de um processo chamado hidratação parcial de ácidos graxos insaturados. Essas gorduras têm uma configuração trans em vez da naturalmente ocorrida cis.\n\nAs gorduras trans podem causar problemas de saúde, como:\n\n1. Risco aumentado para doenças cardíacas.\n2. Insulina resistência em algumas pessoas.\n3. Peso excesso.\n4. Problemas digestivos.\n5. Perda dos benefícios naturais das gorduras originais ao serem hidratadas.\n\nAlém disso, o processo de hidratação remove os ácidos graxos ômega-3 e ômega-6 do corpo humano, reduzindo assim seus benefícios.\n\nNo entanto, alguns tipos de gorduras trans naturais não apresentam os mesmos riscos à saúde como as gorduras trans sintéticas. Estas são encontradas em animais ruminantes, como ovelhas, cabras e vacas, e estão presentes na carne, leite e outros produtos lácteos.\n\nAinda assim, é importante lembrar que mesmo essas gorduras trans naturais não são completamente seguras para o corpo humano.",
+  "seconds": 72.4,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Quais são os sintomas da anemia por deficiência de ferro?": {
+  "lang": "pt",
+  "question": "Quais são os sintomas da anemia por deficiência de ferro?",
+  "answer": "Os sintomas da anemia por deficiência de ferro incluem:\n\n• Fadiga (falta de energia)\n• Fracação física e mental\n• Manchas na pele (paleação)\n• Falta de ar (dificuldade para respirar)\n• Dívidas (tonturas ou falta de concentração)\n\nEstes sintomas são causados pelo fato de o ferro ser essencial para a função do metabolismo energético e para a saúde dos tecidos sanguíneos. A anemia por deficiência de ferro pode levar à perda de peso, dificuldades de crescimento em crianças e adolescentes, problemas de aprendizado no ensino infantil e escolar, além de distúrbios mentais, motores e comportamentais.",
+  "seconds": 48.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:O que a deficiência de vitamina A causa?": {
+  "lang": "pt",
+  "question": "O que a deficiência de vitamina A causa?",
+  "answer": "A deficiência de vitamina A pode causar várias condições, incluindo:\n\n1. Perda total da visão: Isso ocorre quando o corpo não consegue produzir o suficiente vitamina A para manter os olhos funcionando corretamente.\n\n2. Bitot's Spots: Esses são pequenos pontos avermelhados na superfície dos olhos que podem levar ao cego se não tratados.\n\n3. Falta de crescimento e desenvolvimento: A vitamina A é essencial para o crescimento e desenvolvimento do corpo, especialmente nos primeiros anos de vida.\n\n4. Defeitos no nascimento: Se a criança tiver uma deficiência de vitamina A durante o período fetal, pode ter problemas de desenvolvimento como falta de membros, coração, olho ou ouvido.\n\n5. Cânceres: A vitamina A tem um papel importante em regulamentar o crescimento e morte das células, especialmente nas estruturas que cobrem órgãos. No entanto, algumas pesquisas sugerem que suplementos de vitamina A poderiam aumentar o risco de câncer de pulmão, garganta e fígado em pessoas com alto risco de câncer.\n\n6. Deficiências hormonais: A vitamina A também pode alterar o número de proteínas em células através de interações",
+  "seconds": 75.9,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Qual é a diferença entre fibra solúvel e insolúvel?": {
+  "lang": "pt",
+  "question": "Qual é a diferença entre fibra solúvel e insolúvel?",
+  "answer": "A diferença entre fibras solúveis e insolúveis está relacionada à sua disponibilidade para serem decompostas por bactérias no intestino grosso.\n\nFibras solúveis são mais facilmente acessíveis às enzimas bacterianas do que as fibras insolúveis. Isso significa que elas podem ser decompostas de forma maior em comparação com as fibras insolúveis. Embora algumas das fibras insolúveis também sejam decompostas, isso ocorre de maneira menor.\n\nPor outro lado, os alimentos ricos em fibras insolúveis, como o trigo inteiro ou o alface, não são tão facilmente decompostos pelas bactérias intestinais. Isto pode levar a uma maior quantidade de fibras intactas sendo absorvidas pelo corpo, o que pode ajudar na digestão e na saúde geral.\n\nEm resumo, enquanto as fibras solúveis permitem que parte da fibra seja decomposta pelos bactérias intestinais, as fibras insolúveis mantêm essa parte intacta, permitindo assim que a maioria da fibra seja absorvida pelo corpo.",
+  "seconds": 66.2,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ }
+}

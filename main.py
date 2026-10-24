@@ -20,9 +20,9 @@ from rag.pipeline import RAG
 
 def cmd_build(args, rag: RAG):
     if args.pdf:
-        rag.index_pdf(args.pdf, page_offset=args.page_offset)
+        rag.index_pdf(args.pdf, page_offset=args.page_offset, ocr=args.ocr)
     else:
-        rag.index_pdf(download_pdf(), page_offset=config.BOOK_PAGE_OFFSET)
+        rag.index_pdf(download_pdf(), page_offset=config.BOOK_PAGE_OFFSET, ocr=args.ocr)
 
 
 def load_index_or_exit(args, rag: RAG):
@@ -70,6 +70,8 @@ def main():
                        help="páginas iniciais a descontar na numeração (capa, sumário...)")
     build.add_argument("--model", default=config.EMBEDDING_MODEL,
                        choices=list(config.EMBEDDING_MODELS), help="modelo de embedding")
+    build.add_argument("--ocr", action=argparse.BooleanOptionalAction, default=config.OCR,
+                       help="usa OCR nas páginas digitalizadas (sem texto)")
 
     for name in ("search", "ask", "chat"):
         p = sub.add_parser(name)
@@ -80,10 +82,14 @@ def main():
         p.add_argument("--sources", action="store_true", help="mostra os trechos usados")
         p.add_argument("--rerank", action=argparse.BooleanOptionalAction, default=config.RERANK,
                        help="reordena os resultados com um cross-encoder")
+        if name != "search":
+            p.add_argument("--llm", default=config.LLM_MODEL, choices=list(config.LLM_MODELS),
+                           help="modelo que escreve a resposta")
 
     args = parser.parse_args()
     rag = RAG(embedding_model=getattr(args, "model", config.EMBEDDING_MODEL),
-              rerank=getattr(args, "rerank", config.RERANK))
+              rerank=getattr(args, "rerank", config.RERANK),
+              llm=getattr(args, "llm", config.LLM_MODEL))
     if args.command == "build":
         cmd_build(args, rag)
         return

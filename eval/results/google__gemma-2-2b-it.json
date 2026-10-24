@@ -1,0 +1,398 @@
+{
+ "en:How does saliva help with digestion?": {
+  "lang": "en",
+  "question": "How does saliva help with digestion?",
+  "answer": "Saliva plays a crucial role in the initial stages of digestion, both mechanically and chemically. \n\n**Mechanically:** Saliva lubricates the food, making it easier to chew and swallow. This process is called **mastication**, and it's aided by the physical action of the teeth.\n\n**Chemically:** Saliva contains the enzyme **salivary amylase**, which begins the breakdown of complex carbohydrates like starch into smaller sugar molecules. This process is called **chemical digestion**. \n\nEssentially, saliva helps prepare the food for further digestion by making it easier to swallow and initiating the breakdown of carbohydrates.",
+  "seconds": 142.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What causes scurvy?": {
+  "lang": "en",
+  "question": "What causes scurvy?",
+  "answer": "Scurvy is caused by a deficiency of vitamin C.",
+  "seconds": 14.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is rickets and what causes it?": {
+  "lang": "en",
+  "question": "What is rickets and what causes it?",
+  "answer": "Rickets is a bone disease that primarily affects children. It is caused by a deficiency of vitamin D. \n\nHere's why:\n\n* **Vitamin D's Role:** Vitamin D is crucial for calcium absorption. It works with parathyroid hormone to regulate calcium levels in the body. \n* **Rickets' Impact:** When a child doesn't get enough vitamin D, their body can't absorb enough calcium from their diet or supplements. This leads to weak, soft, and deformed bones. \n* **Consequences:**  Rickets can cause bones to be fragile and prone to fractures, making children more susceptible to injuries. \n\nEssentially, rickets is a consequence of a lack of vitamin D, which is essential for healthy bone development.",
+  "seconds": 74.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is a goiter and why does it develop?": {
+  "lang": "en",
+  "question": "What is a goiter and why does it develop?",
+  "answer": "A goiter is a gross enlargement of the thyroid gland in the neck. It develops when the body lacks enough iodine, which is essential for making thyroid hormone. This hormone regulates many important bodily functions, including metabolism, growth, and development.  \n\nWhen the body doesn't have enough iodine, it can't produce enough thyroid hormone, leading to a deficiency called hypothyroidism. This deficiency can cause a range of symptoms, including fatigue, sensitivity to cold, constipation, weight gain, depression, dry, itchy skin, and paleness.  In severe cases, especially in infants and children, it can lead to cretinism, a condition that causes severe physical and neurological problems.",
+  "seconds": 68.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is pellagra?": {
+  "lang": "en",
+  "question": "What is pellagra?",
+  "answer": "Pellagra is a medical condition caused by a deficiency of niacin (vitamin B3).  It was historically a common problem in the 19th century in North America, particularly among poorer Americans who relied heavily on refined cornmeal as a staple food. \n\nThe symptoms of pellagra include:\n\n* **Fatigue**\n* **Decreased appetite**\n* **Indigestion**\n\nThese symptoms are often followed by the \"four D's\":\n\n* **Diarrhea**\n* **Dermatitis** (skin rash)\n* **Dementia** (mental confusion)\n* **Death** \n\nPellagra occurs when the body doesn't have enough niacin to support its metabolic functions.",
+  "seconds": 67.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:Which vitamin deficiency causes beriberi?": {
+  "lang": "en",
+  "question": "Which vitamin deficiency causes beriberi?",
+  "answer": "Beriberi is caused by a deficiency in **thiamin (B1)**.",
+  "seconds": 20.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is phenylketonuria?": {
+  "lang": "en",
+  "question": "What is phenylketonuria?",
+  "answer": "Phenylketonuria (PKU) is a rare genetic disorder that affects the body's ability to break down phenylalanine, an amino acid found in protein. \n\nPeople with PKU lack a functional enzyme that converts phenylalanine to tyrosine, an essential amino acid. This leads to a buildup of phenylalanine and its metabolic products in the body. If untreated, this buildup can cause progressive brain damage and seizures.",
+  "seconds": 41.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is lactose intolerance?": {
+  "lang": "en",
+  "question": "What is lactose intolerance?",
+  "answer": "Lactose intolerance is a condition that occurs when people lack enough of the enzyme lactase. This enzyme is responsible for breaking down lactose, a sugar found in dairy products, into simpler sugars that can be absorbed by the body. \n\nWhen someone has lactose intolerance, their body can't properly digest lactose. This means the undigested lactose travels to the large intestine where bacteria break it down. This process produces gas, leading to symptoms like diarrhea, bloating, and abdominal cramps. \n\nThe severity of lactose intolerance varies depending on how much lactose is consumed and the degree of lactase deficiency.  It's more common in adults and is often associated with certain racial groups, with African Americans, Hispanic Americans, American Indians, and Asian Americans having a higher incidence compared to those of northern European descent.",
+  "seconds": 73.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is kwashiorkor?": {
+  "lang": "en",
+  "question": "What is kwashiorkor?",
+  "answer": "Kwashiorkor is a severe dietary protein deficiency disease. It primarily affects children under one year old in poor countries. \n\nHere's what causes it:\n\n* **Low protein intake:**  Children with Kwashiorkor don't get enough protein in their diet, which is essential for building and repairing tissues.\n* **Low calorie intake:**  They also don't consume enough calories, leading to overall malnutrition.\n* **Water retention:**  The lack of protein in their diet prevents the body from producing enough albumin, a protein that helps hold water in the blood vessels. This leads to water moving out of the blood vessels and into the tissues, causing swelling, especially in the legs and abdomen.\n\n**Symptoms of Kwashiorkor include:**\n\n* Swelling (edema) of the feet and abdomen\n* Poor skin health\n* Growth retardation\n* Low muscle mass\n* Liver malfunction\n* Diarrhea\n* Fatigue\n* Peeling skin\n* Irritability\n\nKwashiorkor is a serious condition with a high mortality rate, especially in children.",
+  "seconds": 95.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:How is body mass index calculated?": {
+  "lang": "en",
+  "question": "How is body mass index calculated?",
+  "answer": "Body Mass Index (BMI) is calculated using your weight and height. \n\nHere's the formula:\n\n**BMI = [weight (lb) x 703] ÷ height (in)2** \n\nor\n\n**BMI = [weight (kg)] ÷ height (m)2**\n\nWhere:\n\n* **weight (lb)** is your weight in pounds.\n* **height (in)** is your height in inches.\n* **weight (kg)** is your weight in kilograms.\n* **height (m)** is your height in meters.\n\nYou can also use online calculators provided by the National Heart, Lung, and Blood Institute and the CDC to calculate your BMI.",
+  "seconds": 70.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is hyponatremia?": {
+  "lang": "en",
+  "question": "What is hyponatremia?",
+  "answer": "Hyponatremia, also known as water intoxication, is a condition that occurs when the sodium levels in your blood become too low. \n\nHere's how it happens:\n\n* **Excessive sodium loss or water intake:**  This is the primary cause.  \n* **Water moves to where solutes are more concentrated:**  When sodium levels drop, water moves from your bloodstream into your cells to try and balance the concentration.\n* **Cells swell:** This swelling can be dangerous, especially in the brain and lungs.\n* **Serious consequences:**  Hyponatremia can lead to confusion, dizziness, seizures, coma, and even death.\n\nThe context explains that hyponatremia is often caused by drinking too much water, especially during prolonged exercise. This dilutes the sodium in your blood, leading to the water moving into your cells.",
+  "seconds": 79.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:Why is folate important to prevent neural tube defects during pregnancy?": {
+  "lang": "en",
+  "question": "Why is folate important to prevent neural tube defects during pregnancy?",
+  "answer": "Folate is crucial for preventing neural tube defects during pregnancy because it's essential for the formation of the baby's brain and spinal cord.  \n\nHere's why:\n\n* **Neural tube development:** The neural tube forms during the first eight weeks of pregnancy and develops into the baby's brain and spinal cord. \n* **Folate's role:** Folate is vital for the production of DNA and RNA, which are necessary for cell growth and development. Adequate folate levels during this critical period help ensure the proper formation of the neural tube.\n* **Reduced risk of defects:**  A deficiency in folate can lead to neural tube defects, such as spina bifida, where the spine doesn't close completely. \n* **Supplementing for prevention:**  The Food and Nutrition Board of the Institute of Medicine (IOM) recommends a higher folate intake during pregnancy (600 micrograms per day) to minimize the risk of neural tube defects.\n\n\nIn short, folate is a vital nutrient that helps ensure the proper development of the baby's brain and spinal cord, and its deficiency can lead to serious birth defects.",
+  "seconds": 107.1,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the role of bile and the gallbladder in fat digestion?": {
+  "lang": "en",
+  "question": "What is the role of bile and the gallbladder in fat digestion?",
+  "answer": "Bile plays a crucial role in fat digestion.  \n\nHere's how it works:\n\n* **Emulsification:** Bile, produced by the liver and stored in the gallbladder, acts like a detergent. It breaks down large fat globules into smaller droplets, a process called emulsification. This increases the surface area of the fat, making it easier for digestive enzymes to break it down.\n* **Facilitating Digestion:** Bile also helps to transport the emulsified fats into the small intestine, where they can be further broken down by pancreatic lipase. \n* **Gallbladder's Role:** The gallbladder acts as a reservoir for bile. When food enters the small intestine, the gallbladder contracts and releases bile into the duodenum, the first part of the small intestine.\n\n\nIn summary, bile is essential for fat digestion because it breaks down large fat globules into smaller droplets, making them more accessible to digestive enzymes and facilitating their absorption.",
+  "seconds": 85.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the glycemic index?": {
+  "lang": "en",
+  "question": "What is the glycemic index?",
+  "answer": "The glycemic index (GI) is a ranking system that measures how quickly a carbohydrate-containing food raises blood glucose levels compared to a reference food, typically white bread or glucose. \n\nHere's a breakdown:\n\n* **How it works:**  The GI is calculated by measuring the blood glucose response of a food after consumption. Foods with a low GI cause a slower and less dramatic rise in blood sugar, while foods with a high GI cause a rapid and significant spike.\n* **Reference food:**  White bread or glucose is used as a standard for comparison. \n* **Low GI foods:**  Foods with a low GI are digested and absorbed more slowly, leading to a gradual increase in blood sugar. \n* **Benefits:**  A diet rich in low GI foods has been linked to weight loss, reduced risk of obesity, type 2 diabetes, and cardiovascular disease. \n\n\nLet me know if you have any other questions!",
+  "seconds": 86.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is peristalsis?": {
+  "lang": "en",
+  "question": "What is peristalsis?",
+  "answer": "Peristalsis is a type of muscular contraction that propels food down the digestive tract.  It's like a series of wave-like muscle contractions that occur in the smooth muscle tissue surrounding the digestive tract. These contractions help move food along the digestive system, from the esophagus to the stomach and then to the small intestine.",
+  "seconds": 34.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is a complete protein?": {
+  "lang": "en",
+  "question": "What is a complete protein?",
+  "answer": "A complete protein is a protein source that contains all nine essential amino acids. These essential amino acids are crucial for the body to function properly. \n\nThe context states that complete protein sources, also known as high-quality protein sources, include animal foods like milk, cheese, eggs, fish, poultry, and meat, as well as some plant-based foods like soy and quinoa. \n\nIt also explains that incomplete protein sources are those that lack one or more of the nine essential amino acids.",
+  "seconds": 49.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is colostrum?": {
+  "lang": "en",
+  "question": "What is colostrum?",
+  "answer": "Colostrum is the special, thick, yellowish or creamy milk produced by the breasts immediately after birth. It's the first milk a baby receives and lasts for about two to five days.  It's packed with concentrated nutrients, including fat-soluble vitamins, minerals, and immunoglobulins (antibodies) that help protect the baby from disease.  Colostrum is crucial for newborns as it fulfills their nutrient needs during those early days.",
+  "seconds": 43.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is botulism?": {
+  "lang": "en",
+  "question": "What is botulism?",
+  "answer": "Botulism is a serious illness caused by the bacterium *Clostridium botulinum*.  It's caused by consuming improperly canned foods, lunch meats, or contaminated garlic. Symptoms can appear within 4 to 36 hours after eating and include nerve dysfunction, such as double vision, difficulty swallowing, speech problems, and progressive paralysis of the respiratory system. Botulism can be fatal.",
+  "seconds": 40.7,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What are trans fats and why are they harmful?": {
+  "lang": "en",
+  "question": "What are trans fats and why are they harmful?",
+  "answer": "Trans fats are a type of fat that is created through a process called hydrogenation. This process involves adding hydrogen to unsaturated fatty acids, which causes them to become \"trans\" instead of the naturally occurring \"cis\" configuration. \n\nWhile some naturally occurring trans fats found in animal products like meat and dairy are not as harmful as the artificially created trans fats, the context highlights that the **harmful effects of trans fats are primarily due to their processing and how the body reacts to them.**\n\nHere's why trans fats are harmful:\n\n* **Increased risk of heart disease:** Trans fats raise LDL (\"bad\") cholesterol and lower HDL (\"good\") cholesterol, contributing to plaque buildup in arteries and increasing the risk of heart disease.\n* **Tissue inflammation:** Consuming large amounts of trans fats can cause inflammation throughout the body.\n* **Insulin resistance:** Trans fats can contribute to insulin resistance, a condition where the body doesn't respond properly to insulin, leading to increased blood sugar levels.\n* **Weight gain:** Trans fats are often associated with weight gain due to their role in increasing fat storage.\n* **Digestive troubles:** Trans fats can also cause digestive issues.\n* **Loss of beneficial fatty acids:** The hydrogenation process destroys omega-3 and omega-6 fatty acids, which are essential for health.\n\n\nThe context emphasizes that trans fats are often found in processed foods like cookies, cakes, chips, and fried foods. It advises consumers to avoid products containing",
+  "seconds": 132.8,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What are the symptoms of iron deficiency anemia?": {
+  "lang": "en",
+  "question": "What are the symptoms of iron deficiency anemia?",
+  "answer": "The text lists the following symptoms of iron deficiency anemia:\n\n* **Fatigue**\n* **Weakness**\n* **Pale skin**\n* **Shortness of breath**\n* **Dizziness**\n* **Swollen, sore tongue** \n\nThese symptoms are linked to the essential functions of iron in energy metabolism and blood health.",
+  "seconds": 39.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What does vitamin A deficiency cause?": {
+  "lang": "en",
+  "question": "What does vitamin A deficiency cause?",
+  "answer": "Vitamin A deficiency can cause a variety of problems, including:\n\n* **Vision loss:**  It's the leading cause of preventable blindness worldwide.  This is because vitamin A is crucial for maintaining the health of the eyes' linings and coverings, and deficiency can lead to conditions like Bitot's spots, which can cause dryness and eventually blindness.\n* **Growth retardation:** Vitamin A plays a role in cell growth and development, and deficiency can lead to stunted growth in children.\n* **Birth defects:** Both in deficiency and excess, vitamin A can cause birth defects in the developing fetus.\n* **Increased cancer risk:**  While vitamin A may help fight certain cancers, high doses of vitamin A supplements have been linked to an increased risk of lung cancer in smokers and those exposed to asbestos.\n* **Xerophthalmia:** This is a condition caused by vitamin A deficiency that can lead to corneal ulceration and blindness.\n\n\nIt's important to note that vitamin A deficiency can also contribute to other health problems, such as malnutrition and impaired immunity.",
+  "seconds": 96.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "en:What is the difference between soluble and insoluble fiber?": {
+  "lang": "en",
+  "question": "What is the difference between soluble and insoluble fiber?",
+  "answer": "The context explains that soluble and insoluble fibers are two categories of dietary fiber. \n\nHere's a breakdown of their differences:\n\n**Soluble Fiber:**\n\n* **Digestion:**  Soluble fibers are more easily broken down by bacteria in the large intestine.\n* **Sources:** Found in foods like peas, beans, oats, barley, and rye.\n* **Benefits:**  \n    * Can help improve cholesterol and blood sugar levels.\n    *  May help regulate blood sugar levels.\n\n**Insoluble Fiber:**\n\n* **Digestion:** Insoluble fibers are not easily broken down by bacteria in the large intestine.\n* **Sources:** Found in foods like whole grains, flax, cauliflower, and avocados.\n* **Benefits:**\n    * Can help prevent constipation. \n\n\nEssentially, soluble fiber is more easily digested by bacteria in the gut, leading to a slower release of glucose into the bloodstream. Insoluble fiber, on the other hand, adds bulk to stool and helps with regularity.",
+  "seconds": 96.0,
+  "correct": false,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Como a saliva ajuda na digestão?": {
+  "lang": "pt",
+  "question": "Como a saliva ajuda na digestão?",
+  "answer": "The text explains that saliva plays a crucial role in the initial stages of digestion, specifically in the mouth. \n\nHere's how:\n\n* **Lubrication:** Saliva moistens the food, making it easier to chew and swallow. This is important for the mechanical breakdown of food.\n* **Chemical breakdown:** Saliva contains an enzyme called salivary amylase, which begins the breakdown of complex carbohydrates (starches) into smaller sugar molecules. \n\nEssentially, saliva helps prepare the food for further digestion by making it easier to chew and initiating the breakdown of some of its components.",
+  "seconds": 58.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que causa o escorbuto?": {
+  "lang": "pt",
+  "question": "O que causa o escorbuto?",
+  "answer": "According to the provided text, scorbutic gums are caused by a **vitamin C deficiency**, a symptom of scurvy.",
+  "seconds": 20.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é raquitismo e qual é a sua causa?": {
+  "lang": "pt",
+  "question": "O que é raquitismo e qual é a sua causa?",
+  "answer": "The provided text does not contain information about Rickets. \n\nThe text focuses on:\n\n* **Oxidative stress:**  A condition caused by an imbalance between free radicals (unstable molecules that can damage cells) and the body's ability to detoxify and repair them. It's linked to various diseases like cancer, heart disease, and Alzheimer's.\n* **Obesity:**  A condition characterized by excessive body fat accumulation, linked to increased risks of diabetes, heart disease, and other health problems.\n* **Overnutrition:**  An epidemic in the US, a risk factor for various diseases like diabetes, cardiovascular disease, and cancer. \n\n\nTo learn about Rickets, you'll need to consult a different source.",
+  "seconds": 68.7,
+  "correct": false,
+  "refused": true,
+  "language_ok": false
+ },
+ "pt:O que é bócio e por que ele se desenvolve?": {
+  "lang": "pt",
+  "question": "O que é bócio e por que ele se desenvolve?",
+  "answer": "The provided text explains what osteoporosis is and how it affects the body. It also mentions that bones grow and mineralize during childhood and puberty, but it doesn't explain what bone is or why it develops. \n\nHere's a breakdown of what the text does say:\n\n* **Osteoporosis:** This is a disease that weakens bones, making them more likely to break. It's more common in women but can affect men too, especially after age 70.\n* **Bone Growth:** Bones grow and mineralize during childhood, adolescence, and puberty. This is when bone growth outpaces bone loss.\n* **Peak Bone Mass:** This is the maximum amount of bone mass a person develops during their lifetime.\n* **Bone Mass Decline:** After age 40, bone loss becomes greater than bone growth, leading to a decline in bone mass.\n\n\n**To answer your question about what bone is and why it develops, you would need to consult other sources.**",
+  "seconds": 93.4,
+  "correct": false,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é pelagra?": {
+  "lang": "pt",
+  "question": "O que é pelagra?",
+  "answer": "According to the text, pellagra is a deficiency of niacin, also known as vitamin B3.  It causes symptoms like fatigue, decreased appetite, and indigestion.  These symptoms can progress to the \"four D's\": diarrhea, dermatitis, dementia, and sometimes even death.",
+  "seconds": 29.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:A deficiência de qual vitamina causa beribéri?": {
+  "lang": "pt",
+  "question": "A deficiência de qual vitamina causa beribéri?",
+  "answer": "The deficiency of **thiamine** causes beriberi.",
+  "seconds": 17.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é fenilcetonúria?": {
+  "lang": "pt",
+  "question": "O que é fenilcetonúria?",
+  "answer": "Phenylketonuria (PKU) is a rare genetic disorder. People with PKU lack a functional enzyme that converts phenylalanine to tyrosine. This means phenylalanine builds up in their bodies, leading to progressive brain damage and seizures if left untreated.",
+  "seconds": 28.2,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é intolerância à lactose?": {
+  "lang": "pt",
+  "question": "O que é intolerância à lactose?",
+  "answer": "The text explains that lactose intolerance is a condition that occurs when people don't have enough of the enzyme lactase. This enzyme is responsible for breaking down lactose, a sugar found in dairy products, into simpler sugars that can be absorbed by the body. \n\nWhen someone has lactose intolerance, the undigested lactose travels to the large intestine where bacteria break it down. This process produces gas, leading to symptoms like diarrhea, bloating, and abdominal cramps. \n\nThe text also states that lactose intolerance is more common in certain racial groups, such as African Americans, Hispanic Americans, American Indians, and Asian Americans, while those of northern European descent have a lower incidence. \n\nThe text doesn't explain the exact causes of lactose intolerance, but it does mention that it's often associated with a lack of lactase production.",
+  "seconds": 75.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é kwashiorkor?": {
+  "lang": "pt",
+  "question": "O que é kwashiorkor?",
+  "answer": "Kwashiorkor is a severe dietary protein deficiency disease. \n\nHere's what we know about it from the text:\n\n* **Cause:** Kwashiorkor is caused by a lack of both protein and calories in a person's diet.\n* **Symptoms:**  It causes swelling in the legs and feet, thin hair, anemia, a pot-belly, and shiny skin. \n* **Who it affects:** It primarily affects children under one year old in poor countries.\n* **Mortality:**  The disease is very dangerous and has a high mortality rate, with over 90% of children with Kwashiorkor dying.\n* **Origin:** The name \"Kwashiorkor\" comes from Ghana and means \"rejected one.\" It was named because it often occurs in children who have recently been weaned from breast milk and are given watery porridge made from low-protein grains.\n* **Protein's role:**  Protein is crucial for fluid balance in the body. A lack of protein in the diet means the body can't produce enough albumin, a protein that helps hold water in the blood vessels. This leads to fluid moving out of the blood vessels and into tissues, causing swelling.\n\n\nLet me know if you have any other questions.",
+  "seconds": 111.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:Como é calculado o índice de massa corporal?": {
+  "lang": "pt",
+  "question": "Como é calculado o índice de massa corporal?",
+  "answer": "The body mass index (BMI) is calculated using your height and weight. \n\nHere's how it works:\n\n1. **Height and Weight:** You need to know your height (in meters or feet and inches) and your weight (in kilograms or pounds).\n2. **The Formula:**  BMI is calculated using a simple formula: BMI = weight (kg) / (height (m) x height (m)) \n3. **Interpreting the Result:**  The result is a number that tells you your BMI category:\n    * **Underweight:**  BMI less than 18.5\n    * **Overweight:** BMI over 25\n    * **Obese:** BMI over 30\n\n**Important Notes:**\n\n* BMI is a good indicator of body fatness, but it doesn't tell the whole story. It doesn't differentiate between muscle mass and fat mass.\n* BMI is a useful tool, but it's important to consider other factors like age, sex, and lifestyle when assessing your health. \n* The context also mentions that the \"ideal\" body weight can vary depending on individual factors like frame size, sex, muscle mass, bone density, age, and height. \n\n\nLet me know if you have any other questions!",
+  "seconds": 120.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é hiponatremia?": {
+  "lang": "pt",
+  "question": "O que é hiponatremia?",
+  "answer": "Hyponatremia, also known as water intoxication, is a condition that occurs when the sodium levels in your blood become too low. \n\nHere's how it happens:\n\n* **Excessive sodium loss:**  When you sweat a lot, especially during intense exercise, you lose sodium along with water. \n* **Water imbalance:**  If you drink too much water without replenishing the sodium lost through sweat, the sodium concentration in your blood becomes diluted.\n* **Osmosis:**  Water naturally moves from areas of high concentration to areas of low concentration. In this case, water moves into your cells, causing them to swell.\n* **Serious consequences:**  This swelling can lead to serious health problems, including seizures, coma, and even death, especially in the brain and lungs.\n\n**In short, hyponatremia is a dangerous condition that can occur when the body's sodium levels become too diluted due to excessive water intake without adequate sodium replacement.**",
+  "seconds": 89.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:Por que o folato é importante para prevenir defeitos do tubo neural na gravidez?": {
+  "lang": "pt",
+  "question": "Por que o folato é importante para prevenir defeitos do tubo neural na gravidez?",
+  "answer": "Folate is important for preventing neural tube defects during pregnancy because it's crucial for the development of the baby's brain and spinal cord. \n\nHere's why:\n\n* **Neural tube formation:** The neural tube forms during the first eight weeks of pregnancy and develops into the baby's brain and spinal cord. \n* **Folate's role:** Folate is essential for the production of DNA and RNA, which are needed for cell growth and division. Adequate folate levels during this critical period help ensure the proper formation of the neural tube.\n* **Reduced risk of defects:**  Studies have shown that adequate folate intake during pregnancy significantly reduces the risk of neural tube defects, such as spina bifida, which is a birth defect where the spinal cord doesn't fully enclose the spinal column.\n\nEssentially, folate acts as a building block for the baby's developing nervous system, and its deficiency can lead to serious birth defects.",
+  "seconds": 91.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:Qual é o papel da bile e da vesícula biliar na digestão de gorduras?": {
+  "lang": "pt",
+  "question": "Qual é o papel da bile e da vesícula biliar na digestão de gorduras?",
+  "answer": "The bile and gallbladder play a crucial role in the digestion of fats. \n\nHere's how:\n\n* **Bile:** Bile is a fluid produced by the liver and stored in the gallbladder. It acts like a detergent, breaking down large fat globules into smaller droplets called micelles. This process, called emulsification, increases the surface area of the fat, making it easier for digestive enzymes to break it down. \n* **Gallbladder:** The gallbladder acts as a storage tank for bile. When food enters the small intestine, the gallbladder releases bile into the duodenum, the first part of the small intestine.\n\n**In summary:** Bile emulsifies fats, making them more accessible to digestive enzymes. This process is essential for efficient fat digestion and absorption.",
+  "seconds": 71.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é o índice glicêmico?": {
+  "lang": "pt",
+  "question": "O que é o índice glicêmico?",
+  "answer": "The glycemic index (GI) is a ranking system that measures how quickly a carbohydrate-containing food raises blood glucose levels. \n\nThink of it like a scale for how quickly a food affects your blood sugar.  \n\n**Here's how it works:**\n\n* **Foods with a low GI** (like whole grains, fruits, and vegetables) cause a slower and less dramatic rise in blood sugar. \n* **Foods with a high GI** (like processed grains, sugary drinks, and white bread) cause a rapid spike in blood sugar.\n\n**Why is this important?**\n\n* **Weight management:** A diet with low-GI foods can help you feel fuller for longer and may aid in weight loss.\n* **Diabetes prevention:**  Low-GI foods can help prevent or manage blood sugar levels, which is important for people with diabetes.\n* **Heart health:**  Lowering blood sugar can also help reduce the risk of heart disease.\n\n**How is it measured?**\n\nThe GI is compared to a reference food, usually white bread or glucose.  Foods are ranked on a scale of 0 to 100, with 100 being the highest GI. \n\n**Important things to remember:**\n\n* **The GI is just one factor to consider.** It doesn't tell the whole story about a food's healthfulness. \n* **The type of carbohydrate matters.**  The amount of fat and fiber",
+  "seconds": 131.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é peristaltismo?": {
+  "lang": "pt",
+  "question": "O que é peristaltismo?",
+  "answer": "Peristaltismo is the rhythmic, wave-like contractions of smooth muscle tissue that propel food through the digestive tract.  These contractions are similar to the squeezing motion you feel when you swallow.  They help move food from the esophagus to the stomach and then through the small intestine, where nutrients are absorbed.",
+  "seconds": 31.4,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é uma proteína completa?": {
+  "lang": "pt",
+  "question": "O que é uma proteína completa?",
+  "answer": "According to the text, a complete protein source is a food that contains all nine essential amino acids. \n\nThese essential amino acids are crucial for the body to function properly.  \n\nThe text provides examples of complete protein sources:\n\n* **Animal-based:** Milk, cheese, eggs, fish, poultry, and meat.\n* **Plant-based:** Soy and quinoa. \n \nThe text also explains that while most plant-based foods are incomplete protein sources, they can be combined with other foods to create a complete protein source. This is called complementary protein.",
+  "seconds": 56.3,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é colostro?": {
+  "lang": "pt",
+  "question": "O que é colostro?",
+  "answer": "According to the text, colostrum is a special type of milk produced by the breasts immediately after birth. It's a thick, yellowish or creamy liquid that is high in nutrients and antibodies. \n\nHere's what the text says about colostrum:\n\n* **It's produced by the breast:** Colostrum is produced by the breast cells in the last trimester of pregnancy and is secreted by the time the baby is born.\n* **It's a protein-rich liquid:** Colostrum is very concentrated in nutrients, especially fat-soluble vitamins, minerals, and immunoglobulins (antibodies).\n* **It's crucial for newborns:** Colostrum is essential for newborns because it provides the necessary nutrients for their early days. It also helps them eliminate waste (meconium).\n* **It lasts for a short time:** Colostrum is only produced for a few days after birth, transitioning to transitional milk after that. \n\n\nThe text emphasizes that colostrum is a vital first milk for newborns, providing them with essential nutrients and protection from diseases.",
+  "seconds": 99.0,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que é botulismo?": {
+  "lang": "pt",
+  "question": "O que é botulismo?",
+  "answer": "The provided text does not contain information about botulism. \n\nThe text focuses on:\n\n* **Osteoporosis:** A bone disease that weakens bones and increases the risk of fractures.\n* **Stenosis:** A heart condition where heart valves don't open properly, leading to blood flow problems.\n* **Obesity:** An excessive accumulation of body fat, linked to health problems like diabetes and heart disease.\n* **Thermoregulation:** The body's ability to maintain a stable temperature. \n \nTo learn about botulism, you'll need to find information from a different source.",
+  "seconds": 58.4,
+  "correct": false,
+  "refused": true,
+  "language_ok": false
+ },
+ "pt:O que são gorduras trans e por que fazem mal?": {
+  "lang": "pt",
+  "question": "O que são gorduras trans e por que fazem mal?",
+  "answer": "Trans gorduras são um tipo de gordura que é criada artificialmente, através de um processo chamado hidrogenação.  \n\n**Por que são prejudiciais?**\n\n* **A hidrogenação:** O processo de hidrogenação transforma gorduras insaturadas, que são gorduras que não possuem um átomo de carbono em sua estrutura, em gorduras saturadas. \n* **A saúde:** A hidrogenação, apesar de ser usada para modificar a textura de alimentos, causa problemas para a saúde. \n    * **Inflamação:** A hidrogenação causa inflamação no corpo.\n    * **Resistência à insulina:** A hidrogenação pode causar resistência à insulina, o que aumenta o risco de diabetes.\n    * **Ganho de peso:** A hidrogenação pode levar ao ganho de peso.\n    * **Problemas digestivos:** A hidrogenação pode causar problemas digestivos.\n    * **Perda de nutrientes:** A hidrogenação destrói os ácidos graxos Ômega 3 e Ômega 6, que são importantes para a saúde.\n    * **Aumento do colesterol LDL:** A hidrogenação aumenta o colesterol LDL, o que aumenta o risco de doenças cardíacas.\n    * **Baixo colesterol HDL:** A hidrogenação diminui o colesterol HDL, o que também aumenta o risco de doenças cardíacas.\n\n**Gorduras trans em alimentos:**\n\n*",
+  "seconds": 132.6,
+  "correct": true,
+  "refused": false,
+  "language_ok": true
+ },
+ "pt:Quais são os sintomas da anemia por deficiência de ferro?": {
+  "lang": "pt",
+  "question": "Quais são os sintomas da anemia por deficiência de ferro?",
+  "answer": "According to the text, the symptoms of iron-deficiency anemia are:\n\n* **Fatigue**\n* **Weakness**\n* **Pale skin**\n* **Shortness of breath**\n* **Dizziness**\n* **Swollen, sore tongue** \n\n\nThe text also mentions that in children, adolescents, and women, iron deficiency can lead to:\n\n* **Poor growth**\n* **Failure to thrive**\n* **Poor performance in school**\n* **Mental, motor, and behavioral disorders** \n\n\nFinally, the text states that elderly individuals are also at risk for iron-deficiency anemia.",
+  "seconds": 63.5,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:O que a deficiência de vitamina A causa?": {
+  "lang": "pt",
+  "question": "O que a deficiência de vitamina A causa?",
+  "answer": "According to the text, vitamin A deficiency can cause several serious problems, including:\n\n* **Vision Loss:**  A lack of vitamin A over time can lead to complete vision loss, making it the leading cause of preventable blindness worldwide. This is because vitamin A is crucial for maintaining the health of the eyes' coverings and linings. Deficiency can cause dryness and damage to these linings, leading to conditions like Bitot's spots.\n* **Growth and Development Issues:** Vitamin A plays a role in cell growth and development, similar to hormones. Deficiency in children can lead to growth retardation. However, it's important to note that this deficiency often occurs alongside protein and iron deficiencies, making it difficult to isolate vitamin A's specific impact.\n* **Birth Defects:** Both in the fetal stages of life and in adults, vitamin A is crucial for the development of limbs, heart, eyes, and ears. Both deficiency and excess can cause birth defects.\n* **Reproductive Issues:** Vitamin A is essential for effective reproduction in both males and females. \n* **Increased Cancer Risk:**  The text suggests that vitamin A may have a role in treating certain cancers, particularly lung, neck, and liver cancers. However, it also mentions that high doses of vitamin A supplements, especially in individuals at high risk for lung cancer (smokers, ex-smokers, asbestos workers), can actually increase the risk of lung cancer.\n\n\nIn summary, vitamin A deficiency can have a significant impact on",
+  "seconds": 130.9,
+  "correct": true,
+  "refused": false,
+  "language_ok": false
+ },
+ "pt:Qual é a diferença entre fibra solúvel e insolúvel?": {
+  "lang": "pt",
+  "question": "Qual é a diferença entre fibra solúvel e insolúvel?",
+  "answer": "The text explains that there are three types of dietary fiber: soluble, insoluble, and functional. \n\n**Soluble fiber** is easily broken down by bacteria in the large intestine, and it's found in foods like peas, beans, oats, barley, and rye.  Examples of soluble fiber include inulin, pectin, and guar gum. \n\n**Insoluble fiber** is not easily broken down by bacteria and is found in foods like whole grains, flax, cauliflower, and avocados. Cellulose, the most abundant fiber in plants, is an example of insoluble fiber.\n\n**Functional fiber** is added to foods and has been shown to provide health benefits. Psyllium-seed husk is an example of functional fiber. \n\nThe text also explains the difference between saturated and unsaturated fats.",
+  "seconds": 79.8,
+  "correct": false,
+  "refused": false,
+  "language_ok": false
+ }
+}

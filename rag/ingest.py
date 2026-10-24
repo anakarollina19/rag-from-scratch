@@ -8,6 +8,7 @@ from spacy.lang.en import English
 from tqdm.auto import tqdm
 
 from . import config
+from .ocr import needs_ocr, ocr_page
 
 
 def download_pdf(path: str = config.BOOK_PATH, url: str = config.BOOK_URL) -> str:
@@ -30,21 +31,26 @@ def text_formatter(text: str) -> str:
     return text.replace("\n", " ").strip()
 
 
-def open_and_read_pdf(pdf_path: str, page_offset: int = 0,
-                      first_page: int = 1, last_page: int | None = None) -> list[dict]:
+def open_and_read_pdf(pdf_path: str, page_offset: int = 0, first_page: int = 1,
+                      last_page: int | None = None, ocr: bool = config.OCR) -> list[dict]:
     """Lê o PDF página por página e coleta estatísticas básicas.
 
     page_offset desconta páginas iniciais (capa, sumário...) para que a
     numeração bata com a impressa no documento. Com 0, vale a do PDF (1, 2, 3...).
     first_page/last_page (contando do 1, inclusive) limitam o trecho do PDF lido.
+    ocr: páginas sem texto (digitalizadas) passam pelo OCR.
     """
     doc = pymupdf.open(pdf_path)
     last_page = min(last_page or len(doc), len(doc))
     pages = []
     for index in tqdm(range(first_page - 1, last_page), desc="Lendo PDF"):
         text = text_formatter(doc[index].get_text())
+        used_ocr = ocr and needs_ocr(text)
+        if used_ocr:
+            text = text_formatter(ocr_page(doc[index]))
         pages.append({
             "page_number": index + 1 - page_offset,
+            "ocr": used_ocr,
             "page_char_count": len(text),
             "page_word_count": len(text.split(" ")),
             "page_token_count": len(text) / 4,  # ~4 caracteres por token

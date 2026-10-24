@@ -41,13 +41,14 @@ def prompt_formatter(query: str, context_items: list[dict]) -> str:
 
 class Generator:
     def __init__(self, model_id: str = config.LLM_MODEL):
+        self.name = model_id
         dtype = torch.float16 if config.DEVICE == "cuda" else torch.float32
         self.tokenizer = AutoTokenizer.from_pretrained(model_id)
         self.model = AutoModelForCausalLM.from_pretrained(
             model_id, dtype=dtype).to(config.DEVICE)
 
     def generate(self, prompt: str, max_new_tokens: int = config.MAX_NEW_TOKENS) -> str:
-        # Gemma instruct espera o formato de chat
+        # modelos "instruct" esperam o formato de chat; cada um tem o seu template
         chat = [{"role": "user", "content": prompt}]
         text = self.tokenizer.apply_chat_template(chat, tokenize=False,
                                                   add_generation_prompt=True)
